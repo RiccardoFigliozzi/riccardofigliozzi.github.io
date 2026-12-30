@@ -1,0 +1,26 @@
+﻿# Data visualisation with Python: choosing the right chart
+
+A chart does more than make data attractive: it helps reveal distributions, relationships and differences that can be missed in a table. In the live session I introduced **data visualisation** with **Python**, using **NumPy** and **Matplotlib**.
+
+## Preparing the work
+
+In a notebook I imported libraries using common aliases: `np` for NumPy and `plt` for `matplotlib.pyplot`. Aliases are optional, but recognisable conventions make code easier for others to read.
+
+I created synthetic data with NumPy for the examples. This is useful for learning to build charts, as long as we remember that observed characteristics also depend on how the data was generated.
+
+## Relationships and distributions
+
+A **scatter plot** helps show how two variables are distributed and identify possible groups or isolated points. A **histogram** shows the distribution of one variable. In the demonstration I added mean and median lines so the two measures could be compared on the chart.
+
+Box plots and individual points can be combined in one figure: the former summarises the distribution, the latter shows observations. The choice depends on the question rather than chart complexity.
+
+Titles, labels and legends complete the work: readers should understand which data they are seeing and which conclusions are justified.
+
+[Watch the Data Masters video](https://www.youtube.com/watch?v=27qYXn0SASA)
+
+## Continue reading
+
+- [From an API to a dashboard: an air-quality data analysis project](01-project-work-data-analyst.en.html)
+- [Analysing video game sales with Excel](18-excel-vendite-videogiochi.en.html)
+
+Explore my [consulting and training services](../index.html#services).

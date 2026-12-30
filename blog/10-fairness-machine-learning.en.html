@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Machine learning and health data: the fairness problem | Riccardo Figliozzi</title>
+<meta name="description" content="A model can perform well overall and behave differently across groups of people. The project discussed in the live session explored this question with historica">
+<link rel="canonical" href="https://riccardofigliozzi.github.io/blog/10-fairness-machine-learning.en.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Machine learning and health data: the fairness problem | Riccardo Figliozzi">
+<meta property="og:description" content="A model can perform well overall and behave differently across groups of people. The project discussed in the live session explored this question with historica">
+<meta property="og:url" content="https://riccardofigliozzi.github.io/blog/10-fairness-machine-learning.en.html">
+<link rel="icon" href="../img/favicon-64.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/blog.css">
+<link rel="alternate" hreflang="it" href="https://riccardofigliozzi.github.io/blog/10-fairness-machine-learning.html">
+<link rel="alternate" hreflang="en" href="https://riccardofigliozzi.github.io/blog/10-fairness-machine-learning.en.html">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="../index.html" aria-label="Riccardo Figliozzi, homepage"><img src="../img/logo.png" alt=""><span>Riccardo Figliozzi</span></a><nav class="blog-nav" aria-label="Navigazione principale"><a href="../index.html#services" data-i18n="nav.services">Servizi</a><a href="index.en.html" aria-current="page">Blog</a><a href="../index.html#contact" data-i18n="nav.contact">Contatti</a><a href="../cv/cv.pdf" target="_blank" rel="noopener noreferrer" data-i18n="nav.cv">CV</a></nav><div class="blog-nav-right"><div class="blog-lang" role="group" aria-label="Lingua / Language"><button class="lang-toggle" type="button" data-lang="it" aria-label="Italiano">IT</button><span aria-hidden="true">/</span><button class="lang-toggle" type="button" data-lang="en" aria-label="English">EN</button></div><div class="blog-social"><a href="https://www.linkedin.com/in/riccardo-figliozzi/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.569-1.852-3.569-1.853 0-2.136 1.899-2.136 3.443v5.695H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 6.286v5.455zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.226.792 24 1.771 24h20.451C23.2 24 24 23.226 24 22.271V1.729C24 .774 23.2 0 22.222 0z"/></svg></a><a href="https://github.com/RiccardoFigliozzi" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.381 1.235-3.221-.123-.303-.535-1.523.117-3.176 0 0 1.008-.322 3.3 1.23a11.5 11.5 0 0 1 6.006 0c2.28-1.552 3.285-1.23 3.285-1.23.653 1.653.242 2.873.12 3.176.765.84 1.23 1.911 1.23 3.221 0 4.61-2.805 5.625-5.475 5.922.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .32.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12z"/></svg></a></div></div></header><main id="main" class="post-shell" lang="en"><a class="back-link" href="index.en.html">← All articles</a><article><header class="post-header"><span class="tag">Machine learning</span><h1>Machine learning and health data: the fairness problem</h1><p class="post-author">BY RICCARDO FIGLIOZZI</p><p class="post-date"><time datetime="2026-05-23">23/05/2026</time></p></header><div class="post-body"><p>A model can perform well overall and behave differently across groups of people. The project discussed in the live session explored this question with historical data on US hospital admissions of patients with diabetes, studying <strong>readmission prediction</strong>.</p>
+<h2>Understanding the dataset</h2>
+<p>Before training, understand what each row represents. In this case, one patient could have multiple admissions: automatically treating those rows as duplicates risked deleting information. <strong>Missing values</strong> also used different codes, including question marks and values marked unknown.</p>
+<p>Cleaning therefore requires reasoned, documented decisions. I showed how the project addressed record selection, missing data and analysis of <strong>clinical and demographic variables</strong>.</p>
+<h2>Comparing models and groups</h2>
+<p>One solution compared a version without direct <strong>demographic information</strong> against variants focused on specific characteristics. The aim was to examine how variable choices affected results and observed disparities.</p>
+<p>No single number resolves the question. Choosing a fairness criterion also requires attention to clinical context: observed differences between groups do not automatically have the same interpretation in every situation.</p>
+<p>The exercise shows why accuracy, data quality and <strong>fairness</strong> should be assessed together. A result on historical data remains an experimental analysis, not a clinical recommendation.</p>
+<p><a href="https://www.youtube.com/watch?v=pTSDehvFGkM" target="_blank" rel="noopener noreferrer">Watch the Data Masters video</a></p>
+<h2>Continue reading</h2>
+<ul>
+<li><a href="07-analisi-spese-assicurative.en.html">Analysing insurance costs: a data analysis project</a></li>
+<li><a href="16-competenze-lavoro-dati-ai.en.html">Skills for data and AI careers: a map of roles</a></li>
+</ul>
+<p>Explore my <a href="../index.html#services">consulting and training services</a>.</p>
+<section class="post-videos" aria-label="Reference video"><h2>Watch the video</h2><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/pTSDehvFGkM" title="Machine learning and health data: the fairness problem" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></section></div></article><div class="post-end"><p>Keep exploring.</p><a href="index.en.html">All articles <span aria-hidden="true">↗</span></a></div></main><footer class="site-footer"><span>Riccardo Figliozzi</span><a href="../index.html">Back to the site <span aria-hidden="true">↗</span></a></footer><script src="../js/i18n.js"></script><script src="../js/blog-nav.js"></script><script src="../js/blog-video.js"></script></body></html>

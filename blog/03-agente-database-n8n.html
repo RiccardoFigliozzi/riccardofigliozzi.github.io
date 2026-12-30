@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interrogare un database con un agente AI in n8n | Riccardo Figliozzi</title>
+<meta name="description" content="Cosa succede se colleghiamo un agente AI a un database e gli permettiamo di usare anche API e ricerca web? Nel video ho costruito un workflow in n8n per esplora">
+<link rel="canonical" href="https://riccardofigliozzi.github.io/blog/03-agente-database-n8n.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Interrogare un database con un agente AI in n8n | Riccardo Figliozzi">
+<meta property="og:description" content="Cosa succede se colleghiamo un agente AI a un database e gli permettiamo di usare anche API e ricerca web? Nel video ho costruito un workflow in n8n per esplora">
+<meta property="og:url" content="https://riccardofigliozzi.github.io/blog/03-agente-database-n8n.html">
+<link rel="icon" href="../img/favicon-64.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/blog.css">
+<link rel="alternate" hreflang="it" href="https://riccardofigliozzi.github.io/blog/03-agente-database-n8n.html">
+<link rel="alternate" hreflang="en" href="https://riccardofigliozzi.github.io/blog/03-agente-database-n8n.en.html">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="../index.html" aria-label="Riccardo Figliozzi, homepage"><img src="../img/logo.png" alt=""><span>Riccardo Figliozzi</span></a><nav class="blog-nav" aria-label="Navigazione principale"><a href="../index.html#services" data-i18n="nav.services">Servizi</a><a href="index.html" aria-current="page">Blog</a><a href="../index.html#contact" data-i18n="nav.contact">Contatti</a><a href="../cv/cv.pdf" target="_blank" rel="noopener noreferrer" data-i18n="nav.cv">CV</a></nav><div class="blog-nav-right"><div class="blog-lang" role="group" aria-label="Lingua / Language"><button class="lang-toggle" type="button" data-lang="it" aria-label="Italiano">IT</button><span aria-hidden="true">/</span><button class="lang-toggle" type="button" data-lang="en" aria-label="English">EN</button></div><div class="blog-social"><a href="https://www.linkedin.com/in/riccardo-figliozzi/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.569-1.852-3.569-1.853 0-2.136 1.899-2.136 3.443v5.695H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 6.286v5.455zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.226.792 24 1.771 24h20.451C23.2 24 24 23.226 24 22.271V1.729C24 .774 23.2 0 22.222 0z"/></svg></a><a href="https://github.com/RiccardoFigliozzi" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.381 1.235-3.221-.123-.303-.535-1.523.117-3.176 0 0 1.008-.322 3.3 1.23a11.5 11.5 0 0 1 6.006 0c2.28-1.552 3.285-1.23 3.285-1.23.653 1.653.242 2.873.12 3.176.765.84 1.23 1.911 1.23 3.221 0 4.61-2.805 5.625-5.475 5.922.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .32.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12z"/></svg></a></div></div></header><main id="main" class="post-shell" lang="it"><a class="back-link" href="index.html">← Tutti gli articoli</a><article><header class="post-header"><span class="tag">AI &amp; automazione</span><h1>Interrogare un database con un agente AI in n8n</h1><p class="post-author">DI RICCARDO FIGLIOZZI</p><p class="post-date"><time datetime="2025-09-05">05/09/2025</time></p></header><div class="post-body"><p>Cosa succede se colleghiamo un <strong>agente AI</strong> a un <strong>database</strong> e gli permettiamo di usare anche API e <strong>ricerca web</strong>? Nel video ho costruito un <strong>workflow in n8n</strong> per esplorare questa possibilità, partendo da una chat e arrivando a un agente capace di scegliere tra più strumenti.</p>
+<p>La dimostrazione usa un database pubblico legato alla ricerca sull’RNA. Il principio si può applicare anche ad altri contesti: dare all’agente accesso a informazioni strutturate, spiegargli quali strumenti ha a disposizione e osservare come li usa per rispondere.</p>
+<h2>Dalla chat all’agente</h2>
+<p>Il punto di ingresso del workflow è un messaggio inviato nella chat di n8n. Il messaggio viene passato a un nodo AI Agent, collegato a un modello linguistico e configurato con un prompt di sistema.</p>
+<p>Nel prompt assegno all’agente il compito di lavorare con il database e indico i tool disponibili. Questo passaggio serve a chiarire il ruolo di ciascuno strumento: l’agente non deve soltanto generare una risposta, ma può richiedere informazioni alle fonti collegate.</p>
+<p>Nel video ho iniziato con un modello OpenAI e ho poi mostrato la possibilità di collegare un modello locale tramite Ollama. Cambiare modello permette di confrontare comportamenti e risultati, tenendo conto delle risorse disponibili sulla propria macchina.</p>
+<h2>Tre strumenti per esplorare il database</h2>
+<p>Per interagire con <strong>PostgreSQL</strong> ho collegato più nodi con compiti distinti:</p>
+<ul>
+<li>un tool per ottenere l’elenco delle tabelle, escludendo quelle di sistema;</li>
+<li>un tool per recuperare informazioni sulla struttura di una tabella;</li>
+<li>un tool che riceve dall’agente una <strong>query SQL</strong> da eseguire.</li>
+</ul>
+<p>Questa divisione permette di affrontare il problema per passaggi. Prima di interrogare una tabella, per esempio, è utile sapere che cosa contiene e quali campi sono disponibili. L’agente può quindi usare le informazioni sullo schema per costruire una richiesta più pertinente.</p>
+<p>Il test ha anche mostrato un limite: alla richiesta di elencare tutte le tabelle, la risposta non le riportava integralmente. Per questo è utile ispezionare direttamente gli output dei nodi e confrontarli con la risposta finale, soprattutto quando completezza e precisione contano.</p>
+<h2>Aggiungere memoria, API e ricerca web</h2>
+<p>Nel workflow ho inserito una memoria semplice per mantenere una finestra della conversazione. Questo consente all’agente di considerare i messaggi precedenti nelle domande successive, entro i limiti della configurazione scelta.</p>
+<p>Il database non era l’unica fonte disponibile. Ho aggiunto un nodo HTTP per interrogare un’API del servizio usato nella dimostrazione e un tool di ricerca web tramite SerpApi. In questo modo l’agente poteva ricorrere a strumenti diversi secondo la domanda ricevuta.</p>
+<p>Un dettaglio emerso nei test è che la presenza di un tool non garantisce che l’agente lo usi: a una domanda sull’RNA, per esempio, non ha necessariamente attivato la ricerca web. Osservare l’esecuzione aiuta a capire quali fonti sono state effettivamente consultate, invece di dedurlo soltanto dal testo della risposta.</p>
+<h2>Cosa verificare nei test</h2>
+<p>L’interfaccia di n8n permette di osservare input, output e strumenti coinvolti in un’esecuzione. Nel caso mostrato, questo è utile per capire se una risposta deriva da una query, da un’API o da una ricerca, e per individuare risultati parziali o errori.</p>
+<p>La possibilità di generare SQL con un modello rende il workflow flessibile, ma non elimina il bisogno di verificare le query e i risultati. La dimostrazione parte da un database pubblico; per applicare un flusso simile a dati aziendali bisogna progettare con attenzione quali dati e operazioni rendere disponibili.</p>
+<p>L’esperimento mostra soprattutto un modo di costruire sistemi agentici a partire da componenti separati: una chat, un modello, una memoria e strumenti con responsabilità definite. Da qui si può procedere per piccoli passi, testando le domande che il sistema deve saper gestire e confrontando il risultato con le fonti effettivamente interrogate.</p>
+<p><strong>Video di riferimento su Data Masters:</strong> <a href="https://www.youtube.com/watch?v=Z0VEhr8Jk00" target="_blank" rel="noopener noreferrer">Video originale su YouTube</a>.</p>
+<h2>Continua a leggere</h2>
+<ul>
+<li><a href="02-agente-calendar-n8n.html">Gestire Google Calendar da Telegram con un agente AI e n8n</a></li>
+<li><a href="09-sql-ecommerce.html">Analizzare un e-commerce con SQL e business intelligence</a></li>
+</ul>
+<p>Scopri anche i miei <a href="../index.html#services">servizi di consulenza e formazione</a>.</p>
+<section class="post-videos" aria-label="Video di riferimento"><h2>Guarda il video</h2><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/Z0VEhr8Jk00" title="Interrogare un database con un agente AI in n8n" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></section></div></article><div class="post-end"><p>Continuiamo a esplorare.</p><a href="index.html">Tutti gli articoli <span aria-hidden="true">↗</span></a></div></main><footer class="site-footer"><span>Riccardo Figliozzi</span><a href="../index.html">Torna al sito <span aria-hidden="true">↗</span></a></footer><script src="../js/i18n.js"></script><script src="../js/blog-nav.js"></script><script src="../js/blog-video.js"></script></body></html>

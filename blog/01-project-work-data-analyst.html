@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Da un’API a una dashboard: un project work di data analysis sulla qualità dell’aria | Riccardo Figliozzi</title>
+<meta name="description" content="Un progetto di analisi dati non comincia con un grafico. Comincia con una domanda, prosegue con la raccolta e la verifica dei dati e arriva solo dopo alla scelt">
+<link rel="canonical" href="https://riccardofigliozzi.github.io/blog/01-project-work-data-analyst.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Da un’API a una dashboard: un project work di data analysis sulla qualità dell’aria | Riccardo Figliozzi">
+<meta property="og:description" content="Un progetto di analisi dati non comincia con un grafico. Comincia con una domanda, prosegue con la raccolta e la verifica dei dati e arriva solo dopo alla scelt">
+<meta property="og:url" content="https://riccardofigliozzi.github.io/blog/01-project-work-data-analyst.html">
+<link rel="icon" href="../img/favicon-64.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/blog.css">
+<link rel="alternate" hreflang="it" href="https://riccardofigliozzi.github.io/blog/01-project-work-data-analyst.html">
+<link rel="alternate" hreflang="en" href="https://riccardofigliozzi.github.io/blog/01-project-work-data-analyst.en.html">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="../index.html" aria-label="Riccardo Figliozzi, homepage"><img src="../img/logo.png" alt=""><span>Riccardo Figliozzi</span></a><nav class="blog-nav" aria-label="Navigazione principale"><a href="../index.html#services" data-i18n="nav.services">Servizi</a><a href="index.html" aria-current="page">Blog</a><a href="../index.html#contact" data-i18n="nav.contact">Contatti</a><a href="../cv/cv.pdf" target="_blank" rel="noopener noreferrer" data-i18n="nav.cv">CV</a></nav><div class="blog-nav-right"><div class="blog-lang" role="group" aria-label="Lingua / Language"><button class="lang-toggle" type="button" data-lang="it" aria-label="Italiano">IT</button><span aria-hidden="true">/</span><button class="lang-toggle" type="button" data-lang="en" aria-label="English">EN</button></div><div class="blog-social"><a href="https://www.linkedin.com/in/riccardo-figliozzi/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.569-1.852-3.569-1.853 0-2.136 1.899-2.136 3.443v5.695H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 6.286v5.455zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.226.792 24 1.771 24h20.451C23.2 24 24 23.226 24 22.271V1.729C24 .774 23.2 0 22.222 0z"/></svg></a><a href="https://github.com/RiccardoFigliozzi" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.381 1.235-3.221-.123-.303-.535-1.523.117-3.176 0 0 1.008-.322 3.3 1.23a11.5 11.5 0 0 1 6.006 0c2.28-1.552 3.285-1.23 3.285-1.23.653 1.653.242 2.873.12 3.176.765.84 1.23 1.911 1.23 3.221 0 4.61-2.805 5.625-5.475 5.922.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .32.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12z"/></svg></a></div></div></header><main id="main" class="post-shell" lang="it"><a class="back-link" href="index.html">← Tutti gli articoli</a><article><header class="post-header"><span class="tag">Data analysis</span><h1>Da un’API a una dashboard: un project work di data analysis sulla qualità dell’aria</h1><p class="post-author">DI RICCARDO FIGLIOZZI</p><p class="post-date"><time datetime="2026-03-13">13/03/2026</time></p></header><div class="post-body"><p>Un progetto di <strong>analisi dati</strong> non comincia con un grafico. Comincia con una domanda, prosegue con la raccolta e la verifica dei dati e arriva solo dopo alla scelta di come presentare i risultati. Per chi vuole lavorare come data analyst, seguire questo percorso dall’inizio alla fine è un modo concreto per mettere alla prova competenze tecniche e capacità di ragionamento.</p>
+<p>Durante una live ho presentato un project work dedicato alla <strong>qualità dell’aria</strong>. Il caso è interessante perché riunisce strumenti diversi: <strong>Python e API</strong> per acquisire i dati, un foglio di calcolo per prepararli e uno strumento di <strong>business intelligence</strong> per costruire un report. Soprattutto, mostra quanto contino le scelte fatte tra un passaggio e l’altro.</p>
+<h2>La domanda e i dati</h2>
+<p>La traccia del progetto chiedeva di realizzare un report sulla qualità dell’aria a partire dai dati di Open-Meteo. Tra le variabili considerate c’erano il particolato PM10 e PM2.5 e altri inquinanti. Alcuni partecipanti hanno integrato anche variabili meteorologiche, come temperatura e pioggia, per ampliare l’analisi.</p>
+<p>Il primo passo consisteva nell’interrogare le API con Python ed esportare i risultati in un file CSV o Excel. L’obiettivo non era scrivere codice fine a sé stesso: l’estrazione doveva produrre una base dati utilizzabile nelle fasi successive. In alcune soluzioni, il notebook Python veniva usato anche per una prima esplorazione, con statistiche descrittive e grafici utili a individuare possibili valori anomali.</p>
+<p>Una delle analisi presentate confrontava la qualità dell’aria di cinque città in continenti diversi; un’altra si concentrava su Bergamo e su alcune variabili specifiche. In entrambi i casi, definire il perimetro dell’analisi era essenziale per capire quali dati raccogliere e come interpretarli.</p>
+<h2>Pulire i dati prima di raccontarli</h2>
+<p>Dopo l’estrazione, la traccia prevedeva una fase di preparazione in Excel o Google Sheets. Qui il lavoro del data analyst diventa meno visibile rispetto alla dashboard finale, ma è decisivo per la sua qualità.</p>
+<p>I controlli e le trasformazioni discussi nella live comprendevano:</p>
+<ul>
+<li>la ricerca di eventuali <strong>duplicati</strong>;</li>
+<li>l’individuazione e la valutazione di valori anomali;</li>
+<li>il controllo della coerenza dei dati;</li>
+<li>la creazione di nuove colonne utili all’analisi;</li>
+<li>l’uso di tabelle pivot per esplorare raggruppamenti e misure preliminari.</li>
+</ul>
+<p>Un valore anomalo non va eliminato automaticamente: è un segnale da esaminare e una scelta da motivare. La pulizia non è una sequenza di operazioni da applicare alla cieca; dipende dai dati disponibili e dalla domanda a cui vogliamo rispondere.</p>
+<h2>Dall’analisi alla dashboard</h2>
+<p>Una volta preparati i dati, i partecipanti potevano costruire il report con strumenti come Power BI, Looker Studio o Tableau Public. La traccia richiedeva almeno due pagine: un vincolo utile a organizzare i contenuti, senza confondere la quantità di grafici con la qualità dell’analisi.</p>
+<p>Una dashboard efficace non si limita a mostrare numeri. Deve aiutare chi la consulta a orientarsi: quali indicatori sono rilevanti? Come si confrontano territori o periodi? Quali informazioni emergono subito e quali richiedono un approfondimento?</p>
+<p>Per questo, nel commentare i lavori, ho dato attenzione anche a struttura, design e data storytelling. Titoli, parole chiave e brevi commenti testuali possono guidare il lettore e chiarire il significato dei grafici. La visualizzazione diventa così uno strumento per comunicare, non soltanto un contenitore di risultati.</p>
+<h2>Un esempio: trasformare l’analisi in una domanda di business</h2>
+<p>Una soluzione presentata durante la live aggiungeva un’idea non prevista dalla traccia: immaginare una campagna pubblicitaria per depuratori d’aria e distribuire un budget ipotetico in funzione dei dati sull’inquinamento.</p>
+<p>La dashboard permetteva di esplorare i risultati per area geografica e periodo. Il valore dell’esercizio stava nel collegare i dati a una possibile decisione: dove concentrare le risorse della campagna? Era un’ipotesi di lavoro, non una dimostrazione che l’inquinamento da solo basti a definire una strategia commerciale. Mostrava però come una domanda pratica possa dare una direzione all’analisi.</p>
+<h2>Perché documentare le scelte</h2>
+<p>Nel project work la <strong>documentazione</strong> aveva un peso importante. Anche quando uno strumento di AI può aiutare a scrivere uno script o a svolgere una parte della pulizia, resta fondamentale spiegare il percorso seguito: da quali domande si è partiti, quali dati sono stati usati, quali trasformazioni sono state applicate e quali difficoltà sono emerse.</p>
+<p>Una documentazione può essere essenziale oppure più articolata. Nell’esempio presentato in live, un documento raccoglieva obiettivi, strumenti, acquisizione dei dati, elementi del codice, struttura del report e metriche. L’aspetto centrale non era il formato del file, ma la possibilità per chi legge di comprendere il ragionamento dietro al risultato.</p>
+<p>Questa attenzione serve anche quando si costruisce un portfolio. Un progetto documentato permette di mostrare non solo che si conoscono Python o uno strumento di BI, ma anche come si affronta un problema: dalla raccolta dei dati alla comunicazione delle conclusioni.</p>
+<p><strong>Video di riferimento su Data Masters:</strong> <a href="https://www.youtube.com/watch?v=KfajLR944_8" target="_blank" rel="noopener noreferrer">Python, API, Data Cleaning &amp; Data Storytelling: scopri un vero project work per Data Analyst</a>.</p>
+<h2>Continua a leggere</h2>
+<ul>
+<li><a href="09-sql-ecommerce.html">Analizzare un e-commerce con SQL e business intelligence</a></li>
+<li><a href="14-data-visualization-python.html">Data visualization con Python: scegliere il grafico giusto</a></li>
+</ul>
+<p>Scopri anche i miei <a href="../index.html#services">servizi di consulenza e formazione</a>.</p>
+<section class="post-videos" aria-label="Video di riferimento"><h2>Guarda il video</h2><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/KfajLR944_8" title="Da un’API a una dashboard: un project work di data analysis sulla qualità dell’aria" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></section></div></article><div class="post-end"><p>Continuiamo a esplorare.</p><a href="index.html">Tutti gli articoli <span aria-hidden="true">↗</span></a></div></main><footer class="site-footer"><span>Riccardo Figliozzi</span><a href="../index.html">Torna al sito <span aria-hidden="true">↗</span></a></footer><script src="../js/i18n.js"></script><script src="../js/blog-nav.js"></script><script src="../js/blog-video.js"></script></body></html>

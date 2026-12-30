@@ -1025,6 +1025,13 @@ nav.hidden {
 
 /* Responsive */
 
+@media only screen and (max-width: 480px) {
+    nav .nav-left li { margin-left: 8px; }
+    nav .nav-left li a { font-size: 12px; }
+    nav .nav-right { margin-right: 10px; }
+    nav .nav-social { display: none; }
+}
+
 @media only screen and (max-width: 768px) {
 
     html,

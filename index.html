@@ -77,6 +77,7 @@
         </a>
         <ul class="nav-left">
             <li><a href="#services" data-i18n="nav.services">Services</a></li>
+            <li><a id="blog-link" href="blog/index.html">Blog</a></li>
             <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
             <li><a href="cv/cv.pdf" target="_blank" data-i18n="nav.cv">CV</a></li>
         </ul>
@@ -237,6 +238,12 @@
     <script src="js/i18n.js"></script>
     <script>
         document.addEventListener('DOMContentLoaded', function () {
+            const blogLink = document.getElementById('blog-link');
+            const syncBlogLink = function (lang) {
+                if (blogLink) blogLink.href = lang === 'en' ? 'blog/index.en.html' : 'blog/index.html';
+            };
+            syncBlogLink(window.RICCARDO_I18N.current);
+            document.addEventListener('riccardo:lang', function (event) { syncBlogLink(event.detail); });
             document.querySelectorAll('.lang-toggle').forEach(function (btn) {
                 btn.addEventListener('click', function () {
                     window.RICCARDO_I18N.setLang(btn.getAttribute('data-lang'));

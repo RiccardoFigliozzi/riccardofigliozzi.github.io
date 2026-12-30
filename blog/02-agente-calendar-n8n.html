@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gestire Google Calendar da Telegram con un agente AI e n8n | Riccardo Figliozzi</title>
+<meta name="description" content="Creare un evento, spostare un appuntamento o aggiungere un’attività può diventare più rapido se possiamo farlo dalla chat che usiamo già. Nel video ho costruito">
+<link rel="canonical" href="https://riccardofigliozzi.github.io/blog/02-agente-calendar-n8n.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Gestire Google Calendar da Telegram con un agente AI e n8n | Riccardo Figliozzi">
+<meta property="og:description" content="Creare un evento, spostare un appuntamento o aggiungere un’attività può diventare più rapido se possiamo farlo dalla chat che usiamo già. Nel video ho costruito">
+<meta property="og:url" content="https://riccardofigliozzi.github.io/blog/02-agente-calendar-n8n.html">
+<link rel="icon" href="../img/favicon-64.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/blog.css">
+<link rel="alternate" hreflang="it" href="https://riccardofigliozzi.github.io/blog/02-agente-calendar-n8n.html">
+<link rel="alternate" hreflang="en" href="https://riccardofigliozzi.github.io/blog/02-agente-calendar-n8n.en.html">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="../index.html" aria-label="Riccardo Figliozzi, homepage"><img src="../img/logo.png" alt=""><span>Riccardo Figliozzi</span></a><nav class="blog-nav" aria-label="Navigazione principale"><a href="../index.html#services" data-i18n="nav.services">Servizi</a><a href="index.html" aria-current="page">Blog</a><a href="../index.html#contact" data-i18n="nav.contact">Contatti</a><a href="../cv/cv.pdf" target="_blank" rel="noopener noreferrer" data-i18n="nav.cv">CV</a></nav><div class="blog-nav-right"><div class="blog-lang" role="group" aria-label="Lingua / Language"><button class="lang-toggle" type="button" data-lang="it" aria-label="Italiano">IT</button><span aria-hidden="true">/</span><button class="lang-toggle" type="button" data-lang="en" aria-label="English">EN</button></div><div class="blog-social"><a href="https://www.linkedin.com/in/riccardo-figliozzi/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.569-1.852-3.569-1.853 0-2.136 1.899-2.136 3.443v5.695H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 6.286v5.455zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.226.792 24 1.771 24h20.451C23.2 24 24 23.226 24 22.271V1.729C24 .774 23.2 0 22.222 0z"/></svg></a><a href="https://github.com/RiccardoFigliozzi" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.381 1.235-3.221-.123-.303-.535-1.523.117-3.176 0 0 1.008-.322 3.3 1.23a11.5 11.5 0 0 1 6.006 0c2.28-1.552 3.285-1.23 3.285-1.23.653 1.653.242 2.873.12 3.176.765.84 1.23 1.911 1.23 3.221 0 4.61-2.805 5.625-5.475 5.922.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .32.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12z"/></svg></a></div></div></header><main id="main" class="post-shell" lang="it"><a class="back-link" href="index.html">← Tutti gli articoli</a><article><header class="post-header"><span class="tag">AI &amp; automazione</span><h1>Gestire Google Calendar da Telegram con un agente AI e n8n</h1><p class="post-author">DI RICCARDO FIGLIOZZI</p><p class="post-date"><time datetime="2026-01-23">23/01/2026</time></p></header><div class="post-body"><p>Creare un evento, spostare un appuntamento o aggiungere un’attività può diventare più rapido se possiamo farlo dalla chat che usiamo già. Nel video ho costruito un <strong>workflow in n8n</strong> che riceve messaggi di testo e vocali su <strong>Telegram</strong>, li passa a un <strong>agente AI</strong> e gli permette di interagire con <strong>Google Calendar</strong> e Google Tasks.</p>
+<p>L’idea è semplice: scrivo o detto una richiesta, l’agente individua l’operazione da eseguire e Telegram mi restituisce un messaggio di conferma. Dietro questa esperienza ci sono però alcuni passaggi importanti, dalla trascrizione dei vocali alla gestione della <strong>memoria</strong>.</p>
+<h2>Come funziona il flusso</h2>
+<p>Il workflow parte da un trigger Telegram in ascolto dei messaggi inviati al bot. Un nodo condizionale distingue poi due casi:</p>
+<ul>
+<li>se arriva un messaggio vocale, il flusso scarica il file e lo trascrive;</li>
+<li>se arriva un messaggio di testo, il contenuto viene preparato direttamente per l’agente.</li>
+</ul>
+<p>I due percorsi devono produrre lo stesso tipo di input. Nel video ho incontrato un errore proprio per questo: il testo del messaggio e quello ottenuto dalla trascrizione arrivavano in campi diversi. Uniformarli in un unico campo <code>text</code> permette all’agente di ricevere la richiesta nello stesso formato, indipendentemente dalla sua origine.</p>
+<p>Per la trascrizione ho mostrato l’uso di OpenAI, citando anche Gemini come possibile alternativa. Nel caso presentato, indicare l’italiano aiuta il servizio a interpretare la lingua attesa. Le configurazioni dei nodi e dei modelli possono cambiare nel tempo, quindi vanno controllate nell’interfaccia disponibile quando si costruisce il workflow.</p>
+<h2>Il ruolo dell’agente AI</h2>
+<p>L’agente riceve il testo della richiesta e dispone di diversi strumenti collegati al calendario:</p>
+<ol>
+<li>creare un evento;</li>
+<li>recuperare gli eventi;</li>
+<li>modificare un evento;</li>
+<li>eliminare un evento;</li>
+<li>creare un’attività in Google Tasks.</li>
+</ol>
+<p>Ogni strumento ha una descrizione che ne chiarisce lo scopo. L’agente può usarla per scegliere l’operazione coerente con la richiesta. Per collegare Calendar e Tasks è necessario configurare le relative credenziali e abilitazioni in Google Cloud, come mostrato nella dimostrazione.</p>
+<p>Nel workflow ho collegato un modello principale e un <strong>modello di fallback</strong>. Quest’ultimo può intervenire quando il primo non riesce a completare la richiesta: durante i test del video, per esempio, il flusso ha proseguito usando il modello alternativo.</p>
+<h2>Memoria e riferimenti agli eventi</h2>
+<p>La memoria è utile quando le richieste fanno riferimento a ciò che è appena successo. Dopo aver creato un appuntamento, potrei scrivere «spostalo alle 18» senza ripetere tutte le informazioni. Nel video ho usato l’identificativo dell’utente Telegram come chiave della memoria, così da associare il contesto alla conversazione.</p>
+<p>Per modificare o cancellare un evento serve anche individuare l’evento corretto e il relativo identificativo. È un passaggio da testare con attenzione: una richiesta generica può essere comoda, ma diventa ambigua se in calendario ci sono più appuntamenti simili.</p>
+<p>Nel prompt di sistema ho inoltre inserito la data corrente, utile per interpretare espressioni come «domani» o «dopodomani», e le indicazioni sui tool disponibili.</p>
+<h2>Il compromesso sulle informazioni mancanti</h2>
+<p>Nel video ho scelto di configurare l’agente perché non facesse ulteriori domande. In un test ho chiesto di creare un evento senza indicare l’ora: l’agente ha comunque inserito un orario. È una scelta che rende il flusso più immediato, ma significa anche accettare che il sistema possa completare da solo dettagli non specificati.</p>
+<p>Se per il proprio uso è più importante evitare appuntamenti con informazioni ipotizzate, si può cambiare l’istruzione e chiedere all’agente di domandare i dettagli mancanti. Lo stesso principio vale per la modifica o la cancellazione: conviene definire un comportamento adatto alle conseguenze di un’operazione sbagliata.</p>
+<h2>La risposta su Telegram e i test</h2>
+<p>Al termine dell’operazione, il workflow invia un messaggio di conferma su Telegram. Durante la costruzione ho riscontrato errori legati alla formattazione Markdown della risposta e ho applicato una pulizia dei caratteri per rendere il messaggio compatibile con la configurazione scelta.</p>
+<p>Nella dimostrazione ho provato a creare un evento, modificarne l’orario con un vocale, aggiungere un task e infine cancellare l’evento. Un dettaglio utile: eliminare l’appuntamento non ha eliminato automaticamente anche il task. Per gestire questa seconda operazione sarebbe necessario aggiungere uno strumento dedicato oppure intervenire manualmente.</p>
+<p>Una volta pubblicato il workflow, le esecuzioni si controllano nella sezione dedicata di n8n. Questo progetto è una base da adattare alle proprie esigenze: il punto centrale è collegare un’interfaccia semplice, come Telegram, a strumenti che svolgono operazioni concrete, mantenendo visibili i passaggi e verificando i risultati.</p>
+<p><strong>Video di riferimento su Data Masters:</strong> <a href="https://www.youtube.com/watch?v=jHoNEI-oNH8" target="_blank" rel="noopener noreferrer">Video originale su YouTube</a>.</p>
+<h2>Continua a leggere</h2>
+<ul>
+<li><a href="03-agente-database-n8n.html">Interrogare un database con un agente AI in n8n</a></li>
+<li><a href="04-automation-specialist.html">Che cosa fa un Automation Specialist</a></li>
+</ul>
+<p>Scopri anche i miei <a href="../index.html#services">servizi di consulenza e formazione</a>.</p>
+<section class="post-videos" aria-label="Video di riferimento"><h2>Guarda il video</h2><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/jHoNEI-oNH8" title="Gestire Google Calendar da Telegram con un agente AI e n8n" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></section></div></article><div class="post-end"><p>Continuiamo a esplorare.</p><a href="index.html">Tutti gli articoli <span aria-hidden="true">↗</span></a></div></main><footer class="site-footer"><span>Riccardo Figliozzi</span><a href="../index.html">Torna al sito <span aria-hidden="true">↗</span></a></footer><script src="../js/i18n.js"></script><script src="../js/blog-nav.js"></script><script src="../js/blog-video.js"></script></body></html>
