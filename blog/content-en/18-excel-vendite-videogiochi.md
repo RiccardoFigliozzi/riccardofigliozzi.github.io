@@ -14,13 +14,25 @@ For missing years we discussed options from retrieving the information to retain
 
 Summaries can be turned into charts and arranged on a **dashboard**. Visual form helps compare categories, but the result still depends on earlier checks: a tidy chart does not fix badly imported or misinterpreted data.
 
-## Two checks that affect the analysis
+## Prepare the file before formulas
 
-During import I showed that Excel may interpret numbers, text and decimal separators differently. A platform name made of digits needed to be treated as a **text category**, not a quantity. A wrong type can make filters and aggregations misleading.
+The exercise dataset covered video game sales, titles, platforms and years. After importing it into Excel I checked fields with filters and formatting. One issue was a value made of digits: when it identifies a platform, it is a label and should be treated as text even though it resembles a number.
 
-Another example concerned missing years: the extract shown contained 271 rows without a year. Automatically deleting them was not the only choice. We discussed looking up the value, retaining it as missing with a note, or making another decision consistent with the question. Inserting an average year would create an unobserved value.
+I also showed how the decimal separator affects interpretation. Before sums or averages, check that Excel recognised numeric fields as numbers and retained categories as categories. A correct formula applied to the wrong data type does not repair the import.
 
-After these checks I built pivots for sales by year and platform, then charts. The sequence separates questions about the data from presentation choices: the dashboard comes after understanding what was imported.
+## Decide how to handle missing years
+
+Filtering the missing-year value in the shown file produced 271 rows. We distinguished an empty row from a row with a title and sales but no year: deleting the latter loses the other information too. Options included retrieving the year from a reliable source or retaining it as missing and documenting it in notes.
+
+Only after these checks did I create pivot tables aggregating sales by year, platform and title. Settings allow the aggregation to change, but sum versus average must follow the question. Charts and the dashboard come last: they make summaries readable, not decide whether the data is correct.
+
+## Build and read pivot tables
+
+I built a pivot table summing global sales by year. The result can be sorted to find years with higher totals, or the summary function can be changed. Choose sum versus average before interpreting a chart: a sum gives the recorded total, while an average describes the included rows’ mean value.
+
+I then proposed views by platform and title. The same field supports different comparisons depending on the selected dimension. Before commenting on a ranking, check filters, missing years and the sort field: sorting by a rank column is not necessarily the same as recalculating a ranking from sales.
+
+Charts can be assembled in an Excel dashboard; I also mentioned bringing analysis into Power BI for more structured interactive reporting. The tool choice does not remove preliminary checks: missing values and import interpretation follow the data when presentation changes.
 
 [Watch the Data Masters video](https://www.youtube.com/watch?v=-rLVr7bMpm4)
 

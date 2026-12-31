@@ -14,13 +14,25 @@ In the **Copilot Studio** section I showed an **agent** able to answer questions
 
 The example highlights a practical distinction: answering a question and initiating an action are separate steps. When connecting an operation such as sending a message, verify when it is triggered, what data it uses and how its result is checked.
 
-## From sources to agent instructions
+## What I showed in Copilot chat
 
-In the organisational-account section I showed a notebook example and the ability to connect content as a knowledge source. The support agent configuration included a role description, response instructions and relevant sources. Check these together: a well-written instruction cannot fix an incomplete or outdated source.
+The live session began with a personal-account chat and a research request on an AI topic. I compared the response with more in-depth modes in the demonstrated interface, noting that features and names can change. Even an organised, detailed response still needs source checking: open references and confirm they support the claim.
 
-The demonstrated agent could suggest relevant courses and handle a request to speak to a person. The contact tool had a description explaining when to use it and fields for recipient, subject and message body. I used the Copilot Studio test to inspect the path and see whether the tool was actually invoked.
+I also showed Copilot in the Edge browser. Context may include a visited page or search; usefulness depends on what the tool can access and how the question is phrased. Compare an answer about page content with the page itself.
 
-Feature availability depends on the account and environment. Before replicating the example, check source access, permissions and the action’s behaviour in your own context.
+## Configure a handoff to a person
+
+The Copilot Studio example was a support agent answering questions about a training catalogue. Its setup included a role description, instructions and knowledge sources. I added a tool to handle a request to contact a person, using an email addressed to the team.
+
+The tool description clarifies **when to invoke it**, while recipient, subject and body determine the operation’s data. I tested a request to speak to a person and inspected the agent’s path. To replicate the example, check your environment’s configuration, what content is passed to the message and connector permissions.
+
+## Check which features are available
+
+I used a personal account to explore chat and some generation features. In an image-edit test, the result retained an element I had asked to remove: a concrete example of a partially successful edit. Check even secondary details before using an output in a presentation or elsewhere.
+
+With an organisational account I showed a notebook tied to a topic and reference content. I distinguished creating an agent in the available interface from using Copilot Studio for additional configurations and channels. Capabilities depended on the account demonstrated; check your own environment before replicating steps.
+
+In the support test, asking about a course and requesting a person involved different needs. Inspecting the test path shows when the agent answers from available information and when it uses a contact tool with its configured data and permissions.
 
 [Watch the Data Masters video](https://www.youtube.com/watch?v=4V08q3PAqWA)
 

@@ -14,13 +14,25 @@ Le **tabelle pivot** permettono di riassumere rapidamente le vendite per piattaf
 
 Dai riepiloghi si possono creare grafici e disporli in una **dashboard**. La forma visiva aiuta a confrontare le categorie, ma il risultato resta legato ai controlli fatti prima: un grafico ordinato non corregge dati importati o interpretati male.
 
-## Due controlli che cambiano l’analisi
+## Preparare il file prima delle formule
 
-Durante l’importazione ho mostrato che Excel può interpretare in modo diverso numeri, testo e separatori decimali. Nel dataset, il nome di una piattaforma composto da cifre doveva essere trattato come **categoria testuale**, non come quantità. Se il tipo è sbagliato, anche filtri e aggregazioni possono diventare fuorvianti.
+Il dataset dell’esercitazione riguardava le vendite di videogiochi e comprendeva titoli, piattaforme, anni e dati di vendita. Dopo l’importazione in Excel ho controllato i campi con filtri e formattazione. Un primo problema riguardava il modo in cui un valore composto da cifre veniva interpretato: se identifica una piattaforma, rappresenta un’etichetta e va trattato come testo, anche se assomiglia a un numero.
 
-Un altro esempio riguardava gli anni mancanti: nell’estrazione mostrata erano presenti 271 righe con anno non disponibile. La scelta non era semplicemente cancellarle tutte. Abbiamo discusso la possibilità di cercare il dato, conservarlo come mancante e annotarlo, oppure prendere altre decisioni coerenti con la domanda. Inserire un anno medio creerebbe invece un valore non osservato.
+Ho mostrato anche come il separatore decimale possa influire sull’interpretazione. Prima di calcolare somme o medie, vale la pena verificare che Excel abbia riconosciuto i campi numerici come tali e che le categorie siano rimaste categorie. Una formula corretta applicata a un tipo di dato sbagliato non corregge l’importazione.
 
-Dopo questi controlli ho costruito pivot per vendite per anno e piattaforma e poi grafici. La sequenza è utile perché separa le domande sui dati dalle scelte di presentazione: la dashboard arriva dopo aver capito che cosa è stato importato.
+## Decidere cosa fare con gli anni mancanti
+
+Nel file mostrato, filtrando il valore mancante nella colonna dell’anno si ottenevano 271 righe. Abbiamo distinto una riga priva di informazioni da una riga che contiene vendite e titolo ma non l’anno: eliminare la seconda significherebbe perdere anche gli altri dati. Le alternative discusse comprendevano recuperare l’anno da una fonte attendibile oppure conservare il valore mancante e segnalarlo nelle note.
+
+Solo dopo questi controlli ho costruito tabelle pivot per aggregare vendite per anno, piattaforma e titolo. Le impostazioni consentono di cambiare l’aggregazione, ma bisogna scegliere tra somma e media secondo la domanda. I grafici e la dashboard sono l’ultima fase: rendono più leggibile il riepilogo, non decidono per noi se i dati siano corretti.
+
+## Come costruire e leggere le pivot
+
+Nella dimostrazione ho creato una tabella pivot per sommare le vendite globali per anno. È possibile ordinare il risultato per individuare gli anni con il totale maggiore oppure cambiare la funzione di riepilogo. La scelta tra somma e media va fatta prima di interpretare il grafico: la somma risponde al totale registrato, mentre la media descrive il valore medio delle righe incluse nell’aggregazione.
+
+Ho poi proposto viste per piattaforma e per titolo. La stessa colonna può quindi contribuire a confronti diversi a seconda della dimensione scelta. Prima di commentare una classifica, conviene controllare filtri, eventuali anni senza valore e il campo usato per ordinare: ordinare per una colonna di posizione non equivale necessariamente a ricalcolare la graduatoria dalle vendite.
+
+I grafici possono essere raccolti in una dashboard in Excel; nella live ho citato anche la possibilità di portare l’analisi in Power BI per una reportistica interattiva più strutturata. La scelta dello strumento non cambia i controlli preliminari: i valori mancanti e le interpretazioni dell’importazione seguono i dati anche quando cambia la presentazione.
 
 [Guarda il video su Data Masters](https://www.youtube.com/watch?v=-rLVr7bMpm4)
 

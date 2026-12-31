@@ -40,11 +40,13 @@ La possibilità di generare SQL con un modello rende il workflow flessibile, ma 
 
 L’esperimento mostra soprattutto un modo di costruire sistemi agentici a partire da componenti separati: una chat, un modello, una memoria e strumenti con responsabilità definite. Da qui si può procedere per piccoli passi, testando le domande che il sistema deve saper gestire e confrontando il risultato con le fonti effettivamente interrogate.
 
-## Dallo schema alla query: cosa osservare in n8n
+## Una conversazione che mette alla prova lo schema
 
-Nel video ho configurato un nodo PostgreSQL per elencare le tabelle escludendo quelle di sistema e un secondo per recuperarne la struttura. Un terzo nodo accettava una query prodotta dall’agente: questa separazione permette di vedere se l’agente sta esplorando lo schema o eseguendo una richiesta sui dati.
+Il primo test con i tool PostgreSQL consisteva nel chiedere quali tabelle fossero disponibili. L’agente ha interrogato il nodo dedicato allo schema, ma la sua risposta testuale non riportava l’elenco completo. Ho quindi confrontato il riepilogo con l’output disponibile nell’esecuzione: un risultato parziale può dipendere dal modo in cui l’agente ha riassunto i dati, anche se il nodo ha restituito più informazioni.
 
-Il sistema disponeva anche di un nodo HTTP per un’API della fonte e di SerpApi per la ricerca web. Durante i test, chiedere esplicitamente quali fossero le informazioni disponibili e osservare i singoli nodi ha permesso di confrontare ciò che era stato recuperato con il riepilogo finale. È una distinzione importante: la risposta può essere leggibile ma omettere parte dell’output restituito dal database.
+La memoria è stata poi usata per mantenere una parte della cronologia della conversazione. Questo consente di porre una domanda successiva senza ripetere tutto, ma non sostituisce una verifica delle fonti consultate. Allo stesso modo, l’API della fonte e lo strumento di ricerca web erano opzioni aggiuntive: la loro presenza non significa che siano stati chiamati in ogni risposta.
+
+Per valutare il workflow conviene quindi osservare tre livelli distinti: la richiesta inviata, i tool effettivamente chiamati con i loro output e la risposta finale. Questa separazione aiuta a capire se il problema nasce dalla fonte, dalla query o dal riepilogo prodotto dall’agente.
 
 **Video di riferimento su Data Masters:** [Video originale su YouTube](https://www.youtube.com/watch?v=Z0VEhr8Jk00).
 

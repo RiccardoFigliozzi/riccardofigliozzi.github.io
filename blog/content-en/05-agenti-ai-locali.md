@@ -16,13 +16,25 @@ Model choice depends on **hardware** and available time. In one test, a larger m
 
 Start with a bounded task, inspect which files and tools are accessible, and compare quality and speed with other solutions. Local execution may provide greater control over the environment, but **permissions**, connections and configured services remain part of the design.
 
-## Compare the same task across models
+## An operational brief as a test
 
-In the live session I gave an agent documents to read for an operational brief. The flow showed a file-reading tool and task planning before the output. Repeating a similar request across models helps compare not only final text but also speed and tool-use capability.
+To compare models I used three documents with different roles: a client brief, a technical plan and a risk register. The request was an **operational brief for internal review**, highlighting information, risks and actions. I first produced a reference result with a cloud tool, then repeated the task with the agent and local models.
 
-The machine matters: available memory, GPU and disk space affect which models can load and how quickly they respond. I stopped a test with a larger model after a long wait. The test is useful because it exposes an operational limit rather than only the best result.
+This is more informative than a generic chat question. To compare outputs, check that both systems received the same documents, actually read them and did not miss an important source. The video showed the agent’s work plan and a file-reading operation. Fluent text alone does not establish that every document was interpreted correctly.
 
-We also discussed **plugins** for capabilities such as web search. They are additional components, so their source and permissions deserve attention; being able to install one does not mean every project needs it.
+## Local models, components and integrations
+
+“Local” needs to be considered for each component. The model may run on the computer while the agent uses plugins, connectors or services that communicate externally. Similarly, installing an agent on a VPS may make it available to a messaging bot, but moves execution to a remote server. Identify where the model, memory, files and connected services reside before choosing an architecture.
+
+I also showed a small model-generated local CRM with contact operations and export. The comparison with another model’s result considered speed and output. This evaluates the whole task: not merely whether a model starts, but whether it completes the requested actions in an acceptable time and produces something verifiable.
+
+## What to compare in the brief
+
+In the three-document test, the reference and local result had the same task: read the client brief, technical plan and risk register for an internal review. Start with simple questions: are the documented risks identified? Are source statements distinguished from suggested actions? Can a reader return to the source?
+
+I showed the agent planning and invoking a file-reading tool. Check that step before judging the summary: if an attachment was not read, even fluent text can be incomplete. Compare total time, including model loading.
+
+The CRM experiment suggests another criterion: test the declared features. Adding, editing and exporting contacts are different operations; a visible button alone does not establish that each works.
 
 [Watch the Data Masters video](https://www.youtube.com/watch?v=A8IH7335DGc)
 

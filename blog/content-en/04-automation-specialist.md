@@ -16,13 +16,25 @@ A working demo is only a starting point. To assess value, compare before and aft
 
 Putting a workflow into daily use requires attention to business data, permissions and risks connected to instructions received by models. Good automation makes clear who controls it, which information it uses and when human intervention is needed. The goal is a reliable process rather than adding AI to every step.
 
-## Triggers, conditions and actions
+## A method for moving from process to automation
 
-Before opening a platform, we distinguished three workflow elements. A **trigger** starts the flow; a condition chooses a path; actions perform subsequent steps. APIs and webhooks let the systems exchange information. Describing them helps establish whether a process is repeatable and where checks are needed.
+The specialist’s first job is to make the process observable. Who receives a request? What information is available? Which steps repeat, and which depend on a decision? In my conversation with Giuseppe Mastrandrea, we emphasised **mapping and documenting** the work before choosing a platform. If the procedure changes each time or responsibility is unclear, building a workflow immediately can automate the confusion too.
 
-One example was an email with attachments: the message starts the flow, documents are analysed and extracted information feeds a later operation. Before automating it, clarify expected attachments, the output needed and how to handle cases outside the expected path.
+Once the steps are identified, distinguish deterministic operations from tasks where a language model may help. A trigger might detect an incoming email; a condition might check for an attachment; an action might transfer information to another tool. AI analysis of the contents, if useful, is one step rather than the whole process.
 
-We also distinguished work **before and after the demo**: map and document the process first, then evaluate its real results and impact. These checks make a before-and-after time comparison meaningful.
+## Choosing tools and measures in context
+
+We discussed the Microsoft ecosystem because many organisations already use Outlook, Excel and SharePoint: knowing what is available can avoid introducing another system without a clear reason. n8n and Make offer other ways to connect applications; coding agents can help with more technical integrations or customisation. The choice depends on the process, team skills and data constraints.
+
+Finally, measuring only one execution’s speed is insufficient. We proposed comparing the time required before and after while monitoring quality. If a workflow creates a report quickly but needs many corrections, those corrections belong in the process cost too. Repeat the assessment in real work, not only in a demo.
+
+## Examples of processes to examine
+
+We discussed different activities: updating a CRM, preparing periodic summaries and extracting information from email attachments. Start with a bounded case and describe its input, result and intermediate steps. For a monthly report, establish where the data comes from and who checks the result before it is used.
+
+Distinguishing a fixed rule from a model-assisted step helps determine what to test. A filter follows an explicit condition; a model may respond differently depending on content and instructions. We connected this to governance: business documents, permissions and unwanted instructions must be considered in the design.
+
+A useful pilot does not end after one successful run. Compare results with previous work, record needed corrections and check whether time savings remain in everyday use.
 
 [Watch the Data Masters video](https://www.youtube.com/watch?v=2fE_fJgkD6I)
 

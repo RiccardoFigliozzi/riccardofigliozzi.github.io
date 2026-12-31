@@ -14,13 +14,25 @@ La soluzione presentata usava Tableau e separava gli approfondimenti per distrib
 
 Nel dataset discusso emergevano **associazioni** tra spese e variabili come età, fumo e BMI. È importante leggerle come risultati dell’analisi di quei dati: da sole non dimostrano un rapporto causale né sostituiscono valutazioni cliniche. Il valore del progetto è mostrare come passare da una tabella grezza a domande e risultati comunicabili, mantenendo visibili i limiti dell’interpretazione.
 
-## Dalle colonne originali alle domande
+## Tre domande prima dei grafici
 
-Nel lavoro mostrato, i dati comprendevano informazioni demografiche, sanitarie e geografiche insieme alle spese. Lo studente ha creato colonne come **fascia d’età**, categoria BMI e livello di spesa, poi le ha esplorate con statistiche e grafici preliminari in Excel. Le categorie sono utili per confrontare gruppi, ma possono anche nascondere differenze interne: soglie e definizioni vanno dichiarate.
+La traccia del project work chiedeva di cominciare con l’importazione e l’esplorazione del dataset in Excel. Un’indicazione era formulare **almeno tre domande** da usare come filo conduttore dell’analisi. I dati comprendevano caratteristiche demografiche, informazioni sullo stile di vita e spese assicurative: prima di creare una dashboard, la domanda aiuta a decidere quali colonne sono utili e quali confronti hanno senso.
 
-Nella soluzione sono stati esaminati anche gli assicurati con i costi più elevati e la distribuzione delle spese, caratterizzata da una coda verso valori alti. Questo suggerisce di non affidarsi soltanto alla media: il confronto con mediana e distribuzione aiuta a leggere un campione sbilanciato.
+La fase esplorativa prevedeva statistiche, valori distinti e grafici preliminari, con le prime osservazioni raccolte in un documento. La fase successiva aggiungeva pulizia e nuove variabili, ad esempio categorie di età e BMI. In questa trasformazione le soglie non sono un dettaglio grafico: cambiano il gruppo in cui una persona viene conteggiata e devono essere motivate.
 
-Le possibili iniziative discusse nella live, come programmi di supporto per smettere di fumare, erano spunti da valutare, non effetti dimostrati dal dataset. Prima di tradurre un’associazione in una decisione servirebbero ulteriori verifiche e competenze appropriate.
+## Dalle pivot alla lettura dei risultati
+
+La consegna proponeva almeno tre tabelle pivot, accompagnate da grafici scelti secondo il confronto da mostrare, e una dashboard con filtri e visualizzazioni differenti. In una soluzione esaminata, un foglio raccoglieva minimo, massimo, media, mediana e deviazione standard; altri permettevano di osservare gruppi e costi più elevati.
+
+La documentazione finale doveva collegare operazioni, risultati e possibili azioni. È importante separare i livelli: un dato descrive il campione, un’interpretazione propone una lettura e una raccomandazione ipotizza un intervento. Per esempio, un’associazione tra spesa e una caratteristica non dimostra da sola che modificare quella caratteristica produrrà un determinato risparmio.
+
+## Che cosa controllare nella dashboard
+
+Nel progetto mostrato, le visualizzazioni erano organizzate per temi: distribuzione delle spese, caratteristiche demografiche, stile di vita e combinazioni di variabili. Questo permette di non fermarsi a un unico valore medio. Se la distribuzione ha una lunga coda, pochi casi con costi elevati possono influenzare la media; confrontarla con la mediana e con il grafico della distribuzione offre una lettura più completa.
+
+Una delle tabelle esplorative metteva in evidenza i dieci assicurati con i costi maggiori nel campione. È una vista utile per formulare domande sui casi estremi, ma non rappresenta automaticamente tutti gli assicurati. Quando si passa dai singoli record ai gruppi bisogna esplicitare filtri e criteri di ordinamento, in modo da non confondere un sottoinsieme selezionato con l’intero dataset.
+
+Il report finale serve a collegare questi risultati alle tre domande iniziali. Le possibili raccomandazioni possono essere documentate come ipotesi, distinguendole dai dati osservati e dalle verifiche aggiuntive necessarie prima di una decisione.
 
 [Guarda il video su Data Masters](https://www.youtube.com/watch?v=Wl6HI-Xp_g8)
 

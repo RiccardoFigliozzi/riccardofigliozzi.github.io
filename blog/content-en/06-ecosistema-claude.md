@@ -16,13 +16,25 @@ Claude Design was presented as an environment for exploring interfaces and **moc
 
 The useful distinction lies in the desired result: an answer, a set of documents, an application or a visual prototype each calls for different ways of working and different checks.
 
-## A skill for a project report
+## Chat and Cowork: differences in the request
 
-In the demonstration I requested a skill for tracking business-project progress. Before producing the result, the tool asked about output format, context and whether to prepare test cases. I chose a Word document and examples for verification.
+A chat request can be enough to discuss a problem or ask for an explanation. In the Cowork example, the objective involved several outputs and steps: read a folder, analyse CSV files, clean data, build a dashboard and document the work. It was therefore useful to specify the files and report contents expected.
 
-The questions surface decisions a generic prompt might leave implicit. After receiving the report I could ask for additional sections and refine it. A skill does not eliminate review; it makes the process to repeat clearer.
+The distinction also appears in the plan: Cowork organised tasks and could add steps when it encountered something to investigate. This helps track progress, but the plan does not replace checking data or guarantee correct interpretation. Compare a few report measures with the source CSVs and test the dashboard filters.
 
-In the Cowork example, the initial folder held CSV files and the request called for cleaning, an HTML dashboard and a PDF report of steps and findings. Naming the **expected files** makes completeness easier to check.
+## From dashboard to board
+
+In the Claude Code example, the starting point was an e-commerce analysis report. I requested a local Kanban board for the identified activities, with columns and movable tasks. The prototype used HTML, CSS and JavaScript, so it could be opened and changed locally.
+
+The Design demonstration had a different goal: explore the interface of a language-learning platform, starting with a mobile mockup. One deliverable was an operational tool; the other a visual proposal for review. Defining the deliverable helps choose the environment and prevents mistaking a mockup for a complete application.
+
+## Skills, examples and checking the result
+
+The demonstrated skill structured business-project tracking. During setup I was asked about a Word document and test examples. Those questions make the output format and evaluation method explicit, whereas “make a report” leaves them open.
+
+I asked for more sections after the first version. Even with a reusable skill, compare the request with the output. The same applies to the CSV report: documenting cleaning steps reveals the transformations behind the dashboard.
+
+In Claude Code the report became input for a task board. Moving Kanban tasks is a behaviour to test independently of appearance. This separates the generated file, its source analysis and the interface’s behaviour.
 
 [Watch the Data Masters video](https://www.youtube.com/watch?v=rtrXKeGcCmM)
 

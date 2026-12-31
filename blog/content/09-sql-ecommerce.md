@@ -18,13 +18,25 @@ Nel report presentato, i KPI principali comparivano all’inizio e i grafici off
 
 Il progetto mostra come SQL, analisi esplorativa e visualizzazione siano parti dello stesso lavoro. La documentazione tiene insieme le scelte e rende il risultato più facile da comprendere e discutere.
 
-## Chiavi e tempi di consegna
+## Modellare gli ordini prima di calcolare i KPI
 
-Una delle soluzioni analizzate verificava quali campi identificassero univocamente le righe prima di assegnare le chiavi. Per gli elementi di un ordine, ad esempio, veniva considerata una **chiave composta** dall’identificativo dell’ordine e da quello della singola riga. Anche i pagamenti potevano richiedere più di un campo. Questa verifica conta perché una chiave scelta male può alterare i collegamenti e le aggregazioni successive.
+Nel progetto mostrato, i dataset di e-commerce non erano una sola tabella piatta. La documentazione includeva uno **schema relazionale** per spiegare come collegare ordini, righe e altre informazioni. Prima di costruire un indicatore è utile sapere che cosa rappresenta una riga di ciascuna tabella: un ordine può contenere più prodotti e un collegamento gestito male può ripetere importi o conteggi.
 
-Nel report erano state create anche variabili sui tempi: giorni effettivi di consegna, giorni stimati e intervallo tra accettazione e invio. Sono esempi di informazioni derivate da date presenti nei dati, utili per formulare domande sulla logistica. Per interpretarle occorre mantenere chiara la definizione di ciascun intervallo e distinguere i tempi previsti da quelli effettivi.
+Una delle soluzioni verificava le chiavi prima di assegnarle. Per le righe d’ordine veniva usata la combinazione tra identificativo dell’ordine e identificativo dell’elemento; per i pagamenti venivano considerati l’ordine e la sequenza del pagamento. La verifica dell’unicità di una combinazione va fatta sui dati, non dedotta soltanto dal nome delle colonne.
 
-La dashboard mostrata riutilizzava una struttura visiva simile su più pagine: cambiavano gli indicatori, mentre l’organizzazione aiutava a confrontare le diverse analisi.
+## Esplorare qualità e logistica
+
+Nella live sono stati mostrati controlli su valori mancanti, duplicati e possibili outlier. Una soluzione usava anche valori come «unknown» per rappresentare informazioni mancanti: una scelta da documentare, perché un valore sostitutivo non equivale a conoscere l’informazione originale. Minimo, massimo, media e mediana offrono una prima lettura; i percentili aiutano a indagare la distribuzione.
+
+Tra le variabili create c’erano giorni di consegna effettivi, tempi stimati e intervalli tra accettazione e spedizione. Per usarle in una dashboard bisogna esplicitare quali date vengono sottratte e distinguere una stima da un tempo osservato. Nel report i KPI su ordini, clienti, venditori e fatturato erano poi presentati con una struttura ricorrente nelle varie pagine: questo rende più facile spostarsi tra le analisi mantenendo il contesto.
+
+## Dallo schema alla documentazione del report
+
+Nel caso presentato, il diagramma delle relazioni era accompagnato dalla descrizione delle tabelle e dei campi che le collegavano. Per il lettore del report questo è importante: un numero di ordini, un numero di clienti e un totale di vendite non hanno necessariamente la stessa unità di conteggio. Le query e le relazioni spiegano come si passa dai record alle misure mostrate in dashboard.
+
+La verifica preliminare comprendeva il controllo di valori mancanti e duplicati. In una soluzione i dati mancanti venivano rappresentati come «unknown»: riportare questa decisione nel documento aiuta a capire che cosa compare nelle categorie del report. Analogamente, l’assenza di duplicati trovati nella verifica va riferita ai controlli effettuati, senza trasformarla in una garanzia su qualunque problema di qualità.
+
+La struttura ripetuta delle pagine consentiva di confrontare le analisi mantenendo una disposizione familiare dei KPI. Accanto ai grafici, una sintesi degli insight permetteva di raccontare che cosa era stato osservato e quali domande rimanevano aperte.
 
 [Guarda il video su Data Masters](https://www.youtube.com/watch?v=uN6PuRfyVUw)
 

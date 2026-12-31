@@ -16,13 +16,25 @@ Nel video ho caricato un **CSV**, quindi un’istantanea dei dati. Per vedere da
 
 Titolo, KPI, grafici e controlli devono formare un percorso leggibile. Una dashboard non deve contenere tutto: deve rendere semplici le domande più importanti e lasciare al lettore la possibilità di approfondire con i filtri.
 
-## Dalla tabella a più viste
+## Collegare il dataset e scegliere le misure
 
-Nel percorso mostrato, i dati erano già stati esplorati con Excel e SQL prima dell’importazione in Looker Studio. Una volta collegato il CSV, ho creato un grafico delle vendite per anno e aggiunto un titolo descrittivo. Il punto non era soltanto mostrare un andamento, ma chiedersi che cosa coprisse il dataset prima di interpretare un eventuale calo o aumento.
+La dashboard è l’ultima parte di un percorso mostrato in più incontri: prima l’esplorazione del dataset di videogiochi con Excel, poi l’uso di SQL e infine la costruzione del report in Looker Studio. Nel video ho caricato un CSV e usato campi relativi ad anno, titoli e vendite. Un file di questo tipo rappresenta una fotografia dei dati disponibili al momento del caricamento.
 
-Ho poi aggiunto controlli a elenco per filtrare e organizzato ulteriori informazioni su una seconda pagina. La suddivisione in pagine consente di separare la vista generale dalle analisi per genere o titolo, evitando di concentrare troppe informazioni in un unico spazio.
+Tra gli indicatori mostrati c’erano vendite complessive, media e numero di giochi. Prima di usare un numero come KPI occorre sapere quale aggregazione applica e quali righe comprende: per esempio, una media delle vendite e una somma rispondono a domande diverse. La stessa attenzione serve quando il report esclude righe con valori mancanti.
 
-Nel video ho distinto anche la fonte statica da una collegata: con un CSV caricato, i nuovi dati richiedono un aggiornamento della fonte; con un foglio collegato il comportamento dipende dalla connessione e dalla configurazione. Prima di distribuire il report, conviene verificare che filtri e indicatori rispondano ai dati effettivamente disponibili.
+## Filtri e pagine: cosa cambia per chi legge
+
+Ho aggiunto un controllo a elenco per selezionare l’anno. Nella dimostrazione erano disponibili anche altri tipi di controllo, ma un elenco a discesa offre un punto di partenza semplice per chi apre il report. Dopo averlo aggiunto bisogna verificare quali grafici vengono effettivamente filtrati e che cosa accade ai valori senza anno.
+
+Il grafico delle vendite nel tempo suggeriva possibili interpretazioni, ma nella live ho sottolineato che dipendono anche dalla copertura della fonte: se il dataset rappresenta solo alcune vendite o alcuni canali, un calo non può essere attribuito con certezza a una sola causa. Ho poi organizzato una seconda pagina per altre domande, tra cui il confronto per genere. Separare le viste aiuta a non affollare la pagina iniziale, mantenendo un percorso leggibile.
+
+## Un esempio di lettura del grafico temporale
+
+Nel report ho creato un grafico delle vendite per anno e sostituito un nome tecnico del campo con un titolo più esplicito, «vendite totali per anno». La personalizzazione del titolo e della legenda aiuta chi consulta la pagina a capire che cosa rappresenta la linea senza conoscere il nome originale della colonna.
+
+L’andamento mostrato nel dataset portava a domandarsi perché i valori fossero più bassi in alcuni anni. Nella live ho richiamato una possibile questione di copertura, per esempio la distinzione tra canali fisici e digitali: è un’ipotesi da verificare rispetto alla fonte, non una conclusione provata dal solo grafico. Anche gli anni mancanti e i filtri applicati possono modificare ciò che si vede.
+
+Looker Studio permette di organizzare il report su più pagine e di cambiare tema e stile. Nel video ho mostrato anche la possibilità di partire dai colori di un’immagine. Queste scelte funzionano quando migliorano leggibilità e gerarchia; prima di rifinire l’aspetto conviene controllare che metriche e controlli rispondano alla domanda iniziale.
 
 [Guarda il video su Data Masters](https://www.youtube.com/watch?v=7vjkdBbOqHs)
 

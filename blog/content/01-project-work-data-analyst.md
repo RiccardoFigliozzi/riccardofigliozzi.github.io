@@ -48,11 +48,11 @@ Una documentazione può essere essenziale oppure più articolata. Nell’esempio
 
 Questa attenzione serve anche quando si costruisce un portfolio. Un progetto documentato permette di mostrare non solo che si conoscono Python o uno strumento di BI, ma anche come si affronta un problema: dalla raccolta dei dati alla comunicazione delle conclusioni.
 
-## Cosa rende utile la consegna
+## Definire cosa consegnare e come valutarlo
 
-Nel caso discusso, il risultato non era soltanto la dashboard. La consegna comprendeva anche il **notebook o lo script Python**, il file o il collegamento al report e una documentazione che spiegasse obiettivi e passaggi. Questo permette di risalire dalle visualizzazioni alle operazioni che hanno prodotto i dati.
+La traccia del project work chiedeva un report di almeno due pagine insieme alla documentazione e al codice usato per acquisire i dati. I criteri discussi comprendevano completezza dell’analisi, qualità dello script, preparazione dei dati e chiarezza della dashboard. Questo evita di giudicare il lavoro soltanto dall’aspetto finale: un grafico gradevole deve poter essere ricondotto a dati e trasformazioni comprensibili.
 
-Una delle soluzioni mostrava, oltre all’estrazione, una prima esplorazione con Pandas. Un’altra documentava lo schema relazionale e le misure usate nel report Power BI. Sono scelte diverse dalla traccia minima: il loro valore sta nel chiarire che cosa è stato aggiunto e perché, non nell’aumentare il numero di strumenti utilizzati.
+Una delle documentazioni presentate spiegava obiettivi, acquisizione tramite API, modello dei dati e misure nel report. Un’altra soluzione aggiungeva un’ipotesi di allocazione di budget per una campagna. Sono due modi di arricchire lo stesso percorso: nel primo caso si rende più trasparente la costruzione del report; nel secondo si collega l’analisi a una decisione ipotetica. In entrambi i casi bisogna distinguere ciò che la fonte misura da ciò che viene proposto come interpretazione.
 
 **Video di riferimento su Data Masters:** [Python, API, Data Cleaning & Data Storytelling: scopri un vero project work per Data Analyst](https://www.youtube.com/watch?v=KfajLR944_8).
 

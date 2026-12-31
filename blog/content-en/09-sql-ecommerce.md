@@ -18,13 +18,25 @@ In the report, key KPIs appeared first and charts provided detail. Dashboard qua
 
 The project shows that SQL, exploratory analysis and visualisation are parts of the same work. Documentation connects the decisions and makes results easier to understand and discuss.
 
-## Keys and delivery times
+## Model orders before calculating KPIs
 
-One solution checked which fields uniquely identified rows before assigning keys. Order items, for example, used a **composite key** combining the order ID and item ID. Payments could also require more than one field. An incorrect key can distort subsequent relationships and aggregations.
+The e-commerce datasets were not a single flat table. Documentation included a **relational schema** explaining how orders, order items and other information were linked. Before building an indicator, establish what each table row represents: an order may contain several products, and an incorrect join can repeat amounts or counts.
 
-The report also created time variables: actual delivery days, estimated days and time between acceptance and dispatch. These derived fields support logistics questions. Their definitions must remain clear, and expected times must be distinguished from actual ones.
+One solution checked keys before assigning them. For order items it used the combination of order ID and item ID; for payments it considered order and payment sequence. Verify a combination’s uniqueness in the data rather than inferring it from column names.
 
-The dashboard reused a similar visual structure across pages: the indicators changed, while the consistent organisation made different analyses easier to compare.
+## Explore quality and logistics
+
+The live session showed checks for missing values, duplicates and possible outliers. One solution used values such as “unknown” for missing information: document that choice, because a replacement value is not knowledge of the original. Minimum, maximum, mean and median provide an initial view; percentiles help investigate the distribution.
+
+Derived variables included actual delivery days, estimates and intervals between acceptance and dispatch. A dashboard should explain which dates are subtracted and distinguish an estimate from an observation. KPIs for orders, customers, sellers and revenue then appeared in a recurring layout across pages, making analysis easier to navigate without losing context.
+
+## From schema to report documentation
+
+The relational diagram was accompanied by descriptions of tables and connecting fields. This matters to a report reader: order count, customer count and total sales do not necessarily share a unit of counting. Queries and relationships explain how records become dashboard measures.
+
+Preliminary checks covered missing values and duplicates. One solution represented missing information as “unknown”: documenting that choice explains a category in the report. Similarly, no duplicates found should be understood in relation to the checks performed, not as a guarantee about every quality issue.
+
+A repeated page structure made comparisons easier through familiar KPI placement. A written insight summary complemented charts by stating observations and questions still open.
 
 [Watch the Data Masters video](https://www.youtube.com/watch?v=uN6PuRfyVUw)
 

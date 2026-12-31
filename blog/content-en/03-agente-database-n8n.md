@@ -40,11 +40,13 @@ Generating SQL with a model makes the workflow flexible, but queries and results
 
 The experiment shows how to assemble an agentic system from separate components: chat, model, memory and tools with defined responsibilities. From there, test the questions the system should handle and compare results with the sources actually queried.
 
-## From schema to query: what to inspect in n8n
+## A conversation that tests the schema
 
-I configured one PostgreSQL node to list tables while excluding system tables, and a second to retrieve their structure. A third accepted a query produced by the agent. This separation shows whether the agent is exploring the schema or executing a data request.
+The first PostgreSQL-tool test asked which tables were available. The agent called the schema node, but its text response did not contain the complete list. I compared the summary with the execution output: a partial result can arise from how an agent summarises data even when the node returned more.
 
-The system also had an HTTP node for a source API and SerpApi for web search. During testing, asking what information was available and inspecting individual nodes made it possible to compare retrieved data with the final summary. A readable response can still omit part of the database output.
+Memory retained part of the conversation history, allowing follow-up questions without repeating everything. It does not replace checking sources. Similarly, the source API and web-search tool were additional options: their presence does not mean they were called for every response.
+
+Evaluate three separate levels: the submitted request, tools actually called and their outputs, and the final answer. This helps identify whether a problem originates in the source, query or agent summary.
 
 **Reference video on Data Masters:** [Original YouTube video](https://www.youtube.com/watch?v=Z0VEhr8Jk00).
 

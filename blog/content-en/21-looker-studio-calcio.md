@@ -16,13 +16,25 @@ The example imagined a team considering players and contract expiry dates. In th
 
 Looker Studio organises these elements into a report, but selecting metrics remains the analyst’s responsibility. A clear visualisation makes data easier to discuss; it does not replace checking data quality.
 
-## Prepare the source before charting
+## From source to report fields
 
-In the football dataset, some market values were interpreted as text and needed checking as numbers. The season required care when converting it into a time dimension. If a data type does not match its meaning, sorting and measures may not behave as expected.
+In the demonstration I uploaded a player dataset and inspected the source in Looker Studio. The preview already exposed issues: some market values were read as text, some dates needed conversion and not all contracts had an expiry. Before selecting charts, understand what each field represents and how the tool interprets it.
 
-I built a table with position, country, contract and market value. This preliminary view can suggest questions, such as which players to investigate or which contracts expire in a given period. A bar chart of values can then offer another perspective on the same source.
+I selected information relevant to the hypothetical question, including name, position, country, contract and market value. The starting question was a team evaluating players and contract expiries. A detailed table identifies cases to investigate; a bar chart can compare values if the numeric field is configured correctly.
 
-**Conditional formatting** can highlight rows or cells meeting a condition, such as an expiry date. Before using it for decisions, check nulls, date format and the rule’s definition: colour draws attention but does not certify data quality.
+## Highlight information without hiding limits
+
+I converted a table into other views, including a heatmap table, and demonstrated conditional formatting. A rule can draw attention to expiries in a period, but must match the field’s actual format. If a date is missing or unexpectedly imported, colour can imply certainty the data does not provide.
+
+Underlying visualisation data can be inspected: in the example this exposed null values in important fields. Return to the source, correct or document the issues, and only then refine presentation. A well-designed dashboard makes questions visible; it does not turn incomplete data into reliable data.
+
+## Use fields for a market question
+
+In the football-team example, the table combined position, country, contract and market value. A table shows several characteristics of one player; a bar chart can sort and compare a measure such as market value. That comparison requires the value to be interpreted as a number, not text.
+
+Contract expiry adds a time dimension: which players merit further investigation in a period? I showed a conditional-formatting rule to highlight a value. Test the rule against actual data, especially contracts without dates or dates imported in an unexpected format.
+
+Inspecting underlying table data also exposed null market values. A dashboard should not confuse those with zero: missing information can change rankings and aggregations.
 
 [Watch the Data Masters video](https://www.youtube.com/watch?v=5xUtsVtzA1Y)
 

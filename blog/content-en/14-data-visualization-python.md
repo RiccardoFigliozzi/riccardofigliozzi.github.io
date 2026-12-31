@@ -16,13 +16,25 @@ Box plots and individual points can be combined in one figure: the former summar
 
 Titles, labels and legends complete the work: readers should understand which data they are seeing and which conclusions are justified.
 
-## A synthetic dataset for practice
+## Read a scatter plot without jumping to conclusions
 
-The demonstration used performance times and participant categories. After a first scatter plot, I used different colours for the groups. This makes concentrations and dispersion easier to see, but apparent differences remain **hypotheses to investigate**, especially because the data was generated for the exercise.
+In the notebook I used a scatter plot to inspect two continuous variables, such as age and time. Each point represents an observation. Positions may suggest a pattern, groups or distant values, but the chart alone does not explain the relationship or establish causation.
 
-I added vertical mean and median lines to the histogram. Comparing them supports reasoning about the distribution’s shape; in this example they were close partly because the data was generated with a normal distribution. Do not expect the same behaviour from every real dataset.
+I coloured participant categories to compare their distributions and dispersion. Keep the legend readable and remember that the data was synthetic: observed differences also depend on how the data was generated.
 
-A notebook executes cells individually but depends on a working execution environment or **kernel**. I showed how to select one: if a cell will not run, checking the kernel and available libraries is a useful first step before changing chart code.
+## Histogram, box plot and parameters
+
+A histogram groups values into intervals, or **bins**, and shows how many observations fall in each. The number of bins changes visible detail: too few can hide the shape, while many can make it hard to read. I also customised bar opacity and borders and added vertical mean and median lines.
+
+A box plot provides another summary: its box shows the central portion of the distribution and the internal line the median. Overlaying individual points reveals observations behind that summary. The chart choice depends on the question: comparing groups, examining one distribution and studying two variables are distinct tasks.
+
+## Customising a chart in a notebook
+
+I built Matplotlib figures with dimensions, axis labels, title and legend. These determine whether someone who did not create the notebook can interpret a chart. On a scatter plot, labels should identify each axis and the legend should explain group colours.
+
+For the histogram, bins divide values into intervals, while opacity and border colour change presentation. Mean and median lines provide references, but do not replace the distribution’s shape: datasets with similar means can differ in dispersion and groups.
+
+A box plot combined with individual points joins summary and observations. I showed options affecting mean and median display. If a change removes an element, inspect not just the chart but later code that may still expect to use it.
 
 [Watch the Data Masters video](https://www.youtube.com/watch?v=27qYXn0SASA)
 

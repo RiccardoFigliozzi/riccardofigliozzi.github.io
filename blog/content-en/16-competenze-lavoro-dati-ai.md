@@ -16,13 +16,23 @@ In the discussion, an AI developer was described as someone building application
 
 Rather than chase every new label, start with the type of problem you want to solve and build projects that demonstrate your skills. A foundation in data and the ability to explain your choices remain useful as tools and job titles change.
 
-## Building a roadmap from foundations
+## A shared starting point
 
-We suggested starting with data and a programming language: understand how to collect, organise and query information, then introduce libraries and statistical or machine-learning models. Skills overlap across roles, so a project can reveal whether analysis, model development or LLM application building is the better fit.
+A shared foundation is working with data: understanding sources, querying a database, recognising quality issues and communicating findings. From there, paths diverge. A dataset project can reveal whether someone prefers building a dashboard, developing a predictive model or integrating a language model into an application.
 
-For data analysts we discussed BI tools such as Power BI, Tableau and Looker Studio alongside SQL. For machine learning engineers the discussion extended to pipelines, deployment and monitoring: training a model once is not the whole job; its use and oversight matter too.
+## How responsibilities differ
 
-We also discussed people arriving from non-computing disciplines, such as biotechnology. Domain knowledge can help formulate problems and interpret results. Visual tools and AI can assist with some steps, but understanding data and evaluating outputs remain necessary.
+For data analysts we discussed SQL and business intelligence tools alongside understanding a problem and explaining findings. For machine learning engineers the discussion extended to models over time: data preparation, pipelines, deployment and monitoring belong to the project, not just training.
+
+For AI developers we discussed LLM applications, integration with data and tools, and context management. Generative AI may assist development and study in each role, but outputs still require evaluation. We also emphasised continuous learning: libraries and interfaces change, so documented projects should show not just a tool but the problem solved and choices made.
+
+## What continuous learning means
+
+Tools change quickly: library versions, integrations and interfaces can change how a solution is built. A roadmap should therefore be more than a list of names. Understand each component’s role and keep projects showing how data was used, what was checked and how the result was reached.
+
+For someone from another field, domain experience offers concrete questions. Biotechnology was mentioned, but the idea applies elsewhere: knowledge of a process helps identify relevant information and assess whether output makes sense. It does not replace technical foundations; it gives them an application.
+
+Generative AI can also play two roles: assisting learning or development, and becoming part of a product for others. The latter brings integration, available data and system-limit evaluation into the work as well as prompting.
 
 [Watch the video](https://www.youtube.com/watch?v=gMJk0uKCwzo)
 

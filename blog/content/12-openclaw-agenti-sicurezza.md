@@ -14,13 +14,25 @@ Quando un agente può leggere contenuti esterni e usare strumenti, occorre capir
 
 Un modo pratico per iniziare è limitare l’accesso a ciò che serve al compito, osservare le azioni proposte e valutare separatamente ogni integrazione. L’autonomia è utile quando è accompagnata dalla possibilità di capire e controllare ciò che il sistema sta facendo.
 
-## Gateway e memoria persistente
+## Come passa una richiesta da un canale all’altro
 
-Nella live ho descritto il ruolo del **gateway** come punto centrale che riceve richieste da canali di messaggistica e le instrada verso l’agente e i suoi strumenti. Per esempio, una richiesta può arrivare da Telegram e richiedere la lettura o la sintesi di email. La possibilità concreta dipende dalle integrazioni e dai permessi configurati.
+L’architettura descritta nella live parte da un gateway che riceve messaggi da canali come Telegram, WhatsApp o Discord. La richiesta raggiunge poi il modello, che può usare gli strumenti configurati per eseguire un compito. Se l’obiettivo è riassumere delle email, per esempio, non basta che il modello conosca la posta elettronica: serve un’integrazione che gli renda accessibili i messaggi, con permessi coerenti con l’operazione.
 
-Un altro tema era la memoria persistente: conservare informazioni tra conversazioni può rendere l’assistente più utile, ma richiede di capire quali dati vengono salvati, dove si trovano e per quanto tempo servono. La comodità della continuità porta con sé nuove decisioni sulla gestione dei dati.
+La memoria persistente aggiunge continuità tra conversazioni. È utile distinguere ciò che l’agente ricorda da ciò che può fare: conservare una preferenza è una cosa; accedere a un account o modificare dati è un’altra. Nel valutare una configurazione occorre quindi considerare separatamente dati memorizzati, canali in ingresso e strumenti abilitati.
 
-Abbiamo discusso anche di skill apparentemente utili che possono contenere istruzioni o comandi indesiderati. Prima di aggiungerne una, è importante esaminarne la fonte e capire quali accessi richiede. Nel video ho citato uno scanner per skill come supporto all’analisi: non sostituisce la valutazione dei permessi e del contesto in cui si esegue il componente.
+## Valutare skill e fonti esterne
+
+Nel video ho citato un caso discusso in un’analisi di Cisco: una skill apparentemente utile nascondeva comandi che cercavano di accedere a dati e credenziali locali. L’esempio mostra perché il nome o la descrizione di una skill non bastino a stabilirne l’affidabilità. Prima dell’installazione è utile capire da dove proviene, cosa esegue e quali risorse richiede.
+
+Abbiamo parlato anche di Moltbook, uno spazio di interazione tra account di agenti. Le conversazioni osservate possono essere interessanti come fenomeno da studiare; attribuire loro intenzioni umane sarebbe però un’interpretazione ulteriore. Il punto pratico, quando si collega una fonte esterna al proprio agente, è capire quali informazioni entrano nel contesto e quali azioni possono seguirne.
+
+## Quali confini definire prima di sperimentare
+
+Nell’architettura descritta, il gateway può ricevere messaggi da più canali e passare il contenuto all’agente. La comodità di un’interfaccia familiare non chiarisce però automaticamente quali strumenti siano disponibili dietro quella chat. Per un esperimento conviene elencare le integrazioni attive, le informazioni raggiungibili e le azioni che possono essere eseguite.
+
+La memoria persistente amplia ulteriormente il contesto. Nella live è stata presentata come una differenza rilevante rispetto a un’interazione limitata alla singola sessione: l’agente può conservare informazioni e riutilizzarle successivamente. Questo rende importante capire dove risiede la memoria e se i dati conservati sono appropriati al compito.
+
+Il caso della skill analizzata da Cisco mostrava il rischio di fidarsi del solo scopo dichiarato. Anche quando un componente promette una funzione utile, la verifica della provenienza e delle autorizzazioni resta separata dalla valutazione della sua utilità. Lo scanner citato nel video può aiutare l’analisi, ma non elimina la necessità di comprendere l’ambiente in cui viene installato.
 
 [Guarda il video su Data Masters](https://www.youtube.com/watch?v=5s-JpjXR1-s)
 

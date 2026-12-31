@@ -48,11 +48,11 @@ Documentation can be concise or detailed. In the example presented, a document c
 
 This also matters for a portfolio. A documented project shows not only knowledge of Python or a BI tool, but also how a problem is tackled, from data collection to communicating conclusions.
 
-## What makes the deliverable useful
+## Define deliverables and evaluation
 
-The result discussed was more than a dashboard. The deliverable also included the **Python notebook or script**, the report file or link, and documentation explaining objectives and steps. Together they make it possible to trace visualisations back to the operations that produced the data.
+The project brief called for a report of at least two pages alongside documentation and code used for data acquisition. Criteria discussed included completeness, script quality, data preparation and dashboard clarity. This avoids judging work by its final appearance alone: an attractive chart needs traceable data and understandable transformations.
 
-One solution added preliminary exploration with Pandas; another documented the relational schema and measures used in a Power BI report. These went beyond the minimum brief. Their value lies in explaining what was added and why, rather than increasing the number of tools used.
+One document explained objectives, API acquisition, the data model and report measures. Another solution added a hypothetical campaign-budget allocation. Both extend the same process differently: the first makes report construction transparent; the second connects analysis to a hypothetical decision. In each case distinguish what the source measures from what is proposed as interpretation.
 
 **Reference video on Data Masters:** [Python, APIs, Data Cleaning & Data Storytelling](https://www.youtube.com/watch?v=KfajLR944_8).
 

@@ -51,11 +51,13 @@ In the demonstration I created an event, changed its time with a voice message, 
 
 Once the workflow is published, executions can be reviewed in the relevant n8n section. The project is a starting point to adapt: connect a simple interface such as Telegram to tools that perform real operations, keep the steps visible and verify the results.
 
-## How the workflow branches are configured
+## A test sequence for the workflow
 
-In the voice branch, the condition checks for Telegram’s voice-message type field. The next node uses the file ID to download it before passing it to transcription. In the text branch, an edit-fields node prepares the `text` value. Test each path separately before connecting the agent: missing data is easier to locate.
+I first sent text to create an appointment and checked that it appeared in the calendar. I then sent a voice message to change its time: this second test passed through download and transcription before reaching the update tool. Finally I requested a task and deletion of the event.
 
-For calendar retrieval, the demonstration limited the interval to **one week**. This is a design choice: retrieving every available appointment can provide more information than needed. Updating or deleting an event requires the correct event ID; memory can help with the conversation, but the result should still be checked in the calendar.
+These steps test different behaviour. A chat confirmation is useful, but compare it with Calendar or Tasks to see what actually happened. Deleting the event, for example, did not also delete the associated task: the shown workflow handled the operations with separate tools.
+
+After publication I used n8n’s **Executions** section to inspect runs. It shows which branch was taken and where an error occurred, even when the editor no longer displays nodes moving during the test.
 
 **Reference video on Data Masters:** [Original YouTube video](https://www.youtube.com/watch?v=jHoNEI-oNH8).
 

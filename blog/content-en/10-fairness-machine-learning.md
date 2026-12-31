@@ -10,19 +10,29 @@ Cleaning therefore requires reasoned, documented decisions. I showed how the pro
 
 ## Comparing models and groups
 
-One solution compared a version without direct **demographic information** against variants focused on specific characteristics. The aim was to examine how variable choices affected results and observed disparities.
-
 No single number resolves the question. Choosing a fairness criterion also requires attention to clinical context: observed differences between groups do not automatically have the same interpretation in every situation.
 
 The exercise shows why accuracy, data quality and **fairness** should be assessed together. A result on historical data remains an experimental analysis, not a clinical recommendation.
 
-## One dataset challenge: the rare class
+## Defining the classification problem
 
-The brief distinguished readmissions within 30 days from the rest. The live session noted that within-30-day cases represented about **11%** of admissions in the dataset: an imbalanced target. Overall accuracy can hide behaviour on the less frequent class; confusion matrices, discussed in the video, help expose different error types.
+The dataset contained admissions of patients with diabetes, and the brief focused on readmissions within 30 days. The original variable distinguished several outcomes; the project needed a clear binary target. Because about 11% of admissions in the brief were within 30 days, a classifier favouring the common class could look effective on accuracy alone without being equally useful at identifying the less frequent cases.
 
-Repeated patients require care too. If admissions for the same patient enter both training and evaluation data without a considered split, the comparison can be misleading. Handling repeated records and splitting data should therefore be designed and documented together.
+The brief proposed baseline models such as logistic regression or a decision tree and an ensemble such as a random forest. The point was not automatically to favour complexity, but to justify preparation, splitting and comparison. The live session discussed AUC, precision and recall, and the confusion matrix: each exposes different aspects of predictions and errors.
 
-The solution grouped features by themes including admission conditions, treatment and clinical history. Fairlearn was also mentioned as a fairness-analysis tool. Metric choice still depends on the clinical question and groups considered.
+## Why fairness comparisons need context
+
+One solution compared a “blind” variant without direct demographic information with variants focused on particular characteristics. Removing a column is a choice to evaluate in the results; it does not automatically prove that a model cannot use other correlated information. The analysis must consider overall performance and behaviour across relevant groups.
+
+Repeated admissions per patient add a validation-design question. How are records split, and what information is available at prediction time? These questions help avoid misleading comparisons and possible leakage. Conclusions remain limited to the historical dataset and are not clinical guidance.
+
+## Variables and missing values
+
+The discussed brief included diagnoses, test results, admission data and demographics. Some missing values used different symbols or labels: identifying them requires understanding fields, not just finding empty cells. The session also mentioned columns with only one value and thus no variation to distinguish records in the dataset.
+
+One solution grouped features into admission conditions, treatment and clinical history. A derived feature concerned prior healthcare encounters. Such a feature requires clarity about what information is available when a prediction is intended.
+
+Fairness evaluation adds a question to overall performance: how are outcomes and errors distributed across examined groups? Fairlearn was mentioned as a tool to support the check. Interpret metrics in clinical and preparation context rather than drawing universal conclusions from the exercise.
 
 [Watch the Data Masters video](https://www.youtube.com/watch?v=pTSDehvFGkM)
 

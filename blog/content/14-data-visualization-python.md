@@ -16,13 +16,25 @@ Box plot e punti individuali possono essere combinati nella stessa figura: il pr
 
 Titoli, etichette e legenda completano il lavoro: chi legge deve poter capire quali dati sta guardando e quali conclusioni sono giustificate.
 
-## Un dataset sintetico per esercitarsi
+## Leggere uno scatter plot senza anticipare le conclusioni
 
-Nella dimostrazione i dati rappresentavano tempi di prestazione e categorie di partecipanti. Dopo un primo scatter plot, ho distinto i gruppi con colori diversi: questo rende più facile osservare concentrazioni e dispersione, ma le differenze viste nel grafico restano **ipotesi da approfondire**, soprattutto perché il dataset è stato generato per l’esercizio.
+Nel notebook ho usato uno scatter plot per osservare la relazione tra due variabili continue, come età e tempo. Ogni punto rappresenta un’osservazione. La posizione dei punti può suggerire un andamento, gruppi o valori distanti dagli altri; il grafico da solo non spiega però il motivo della relazione e non dimostra causalità.
 
-Per costruire l’istogramma ho aggiunto due linee verticali, una per la media e una per la mediana. Confrontarle aiuta a ragionare sulla forma della distribuzione; nell’esempio erano vicine anche perché i dati erano stati generati con una distribuzione normale. Non bisogna aspettarsi lo stesso comportamento da qualsiasi dataset reale.
+Nell’esempio ho assegnato colori alle categorie di partecipanti. Questo rende più semplice confrontare le distribuzioni dei gruppi e vedere se alcuni sono più dispersi. È importante mantenere una legenda leggibile e ricordare che i dati erano sintetici: le differenze osservate dipendono anche dalle regole usate per generarli.
 
-Il notebook permette di eseguire le celle una alla volta, ma dipende da un ambiente di esecuzione o **kernel** funzionante. Durante la live ho mostrato anche come selezionarlo: se una cella non parte, controllare il kernel e le librerie disponibili è un primo passo prima di modificare il codice del grafico.
+## Istogramma, box plot e parametri
+
+L’istogramma raggruppa i valori in intervalli, o **bin**, e mostra quante osservazioni cadono in ciascuno. Modificare il numero di intervalli cambia il dettaglio visibile: pochi bin possono nascondere la forma della distribuzione, mentre molti possono renderla difficile da leggere. Nel video ho personalizzato anche opacità e bordi delle barre e aggiunto linee verticali per media e mediana.
+
+Il box plot offre un’altra sintesi: la scatola mostra la parte centrale della distribuzione e la linea interna la mediana. Sovrapporre i singoli punti aiuta a vedere le osservazioni dietro quella sintesi. La scelta tra questi grafici dipende dalla domanda: confronto tra gruppi, distribuzione di una variabile e relazione tra due variabili non sono la stessa operazione.
+
+## Personalizzare un grafico nel notebook
+
+Nel video ho costruito le figure con Matplotlib indicando dimensione, etichette degli assi, titolo e legenda. Sono elementi semplici, ma determinano se un grafico può essere interpretato anche da chi non ha seguito la creazione del notebook. Per lo scatter plot, ad esempio, l’etichetta deve chiarire quale variabile si trova su ciascun asse e la legenda deve spiegare i colori assegnati ai gruppi.
+
+Per l’istogramma abbiamo visto che i bin dividono l’intervallo dei valori in contenitori e che parametri come opacità e colore del bordo modificano la presentazione delle barre. Le linee di media e mediana aggiungono un riferimento, ma non sostituiscono la forma della distribuzione: due dataset con valori medi simili possono apparire diversi quando si osservano dispersione e gruppi.
+
+Il box plot combinato con i punti individuali mette insieme sintesi e osservazioni. Nella live ho mostrato come alcune opzioni influenzino la visualizzazione di media e mediana. Se un elemento scompare dopo una modifica, occorre controllare non solo il grafico ma anche il codice che si aspetta di usarlo successivamente.
 
 [Guarda il video su Data Masters](https://www.youtube.com/watch?v=27qYXn0SASA)
 

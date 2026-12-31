@@ -16,13 +16,25 @@ During a test I encountered **environment** setup problems. I showed how to chec
 
 Design addresses a visual problem: defining interface structure, components and appearance. Initial questions help clarify context before generating a proposal. Whether the output is a report or mockup, work does not end at the first generation: inspect it, explain what does not work and iterate.
 
-## Permissions, work plan and review
+## Prepare the folder and inspect the plan
 
-I gave Cowork a folder containing CSV files. The interface warned that folder access could permit file operations, so choosing the folder and checking permissions are configuration steps before analysis. I suggested considering individual approvals when tighter control is desired.
+I gave Cowork a local folder containing CSV files. Before access, the interface warned that the application could perform operations on the folder’s files. This affects preparation: know which documents are included and which permissions are granted. I showed the choice between approving an individual operation and allowing more automatic behaviour.
 
-After an initial report I requested a dashboard with year and metric filters, then a Kanban view of activities. The result grew iteratively: verify the foundation, add a feature, and check that it is useful and works.
+The request included data analysis, a report and a subsequent dashboard. Cowork organised the task into steps. A plan reveals what the system intends to do, but needs to be read alongside results: if a report uses an unexpected indicator or a filter returns surprising values, revisit the request and check the source data.
 
-Technical preparation affected the demonstration. When the environment was not ready, I checked disk space and retried configuration before proceeding. If an agent keeps repeating operations without a result, checking the environment may matter as much as rewriting the prompt.
+## Iterate on the dashboard and handle errors
+
+After the report, I requested a dashboard with year and metric filters, such as revenue and orders. Later I requested a Kanban view to organise activities over coming months. This illustrates an iterative advantage: begin with analysis, review findings, then add an interface when the information to display is clear.
+
+During the test the execution environment was not ready. I showed checks for available disk space and whether the environment could use the necessary libraries. If an application repeats attempts without progress, stopping to check those conditions can be more useful than merely requesting another output.
+
+## What to request and verify
+
+In the CSV test, the report needed to explain analysis steps and findings; I requested a dashboard only afterwards. Separating requests permits review before adding filters, charts and operational views. A reader must understand which data and period revenue and order measures cover.
+
+The Kanban view was added later, with activities distributed over time. A generated proposal is not an approved plan: check activities, priorities and dates before use. The Design demonstration concerned interface appearance, a separate phase from verifying report data.
+
+Environment checks illustrated another point: insufficient space or an unready environment can stop work before analysis. Check prerequisites and folder permissions to distinguish configuration issues from problems in the request.
 
 [Watch the Data Masters video](https://www.youtube.com/watch?v=qyRQ-9vISag)
 

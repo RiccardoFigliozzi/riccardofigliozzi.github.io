@@ -42,9 +42,10 @@
 <p>The n8n interface lets you inspect inputs, outputs and tools involved in an execution. This helps establish whether an answer came from a query, an API or a search, and identify partial results or errors.</p>
 <p>Generating SQL with a model makes the workflow flexible, but queries and results still need checking. The demonstration uses a public database; applying a similar workflow to business data requires careful design of the data and operations made available.</p>
 <p>The experiment shows how to assemble an agentic system from separate components: chat, model, memory and tools with defined responsibilities. From there, test the questions the system should handle and compare results with the sources actually queried.</p>
-<h2>From schema to query: what to inspect in n8n</h2>
-<p>I configured one PostgreSQL node to list tables while excluding system tables, and a second to retrieve their structure. A third accepted a query produced by the agent. This separation shows whether the agent is exploring the schema or executing a data request.</p>
-<p>The system also had an HTTP node for a source API and SerpApi for web search. During testing, asking what information was available and inspecting individual nodes made it possible to compare retrieved data with the final summary. A readable response can still omit part of the database output.</p>
+<h2>A conversation that tests the schema</h2>
+<p>The first PostgreSQL-tool test asked which tables were available. The agent called the schema node, but its text response did not contain the complete list. I compared the summary with the execution output: a partial result can arise from how an agent summarises data even when the node returned more.</p>
+<p>Memory retained part of the conversation history, allowing follow-up questions without repeating everything. It does not replace checking sources. Similarly, the source API and web-search tool were additional options: their presence does not mean they were called for every response.</p>
+<p>Evaluate three separate levels: the submitted request, tools actually called and their outputs, and the final answer. This helps identify whether a problem originates in the source, query or agent summary.</p>
 <p><strong>Reference video on Data Masters:</strong> <a href="https://www.youtube.com/watch?v=Z0VEhr8Jk00" target="_blank" rel="noopener noreferrer">Original YouTube video</a>.</p>
 <h2>Continue reading</h2>
 <ul>

@@ -14,13 +14,25 @@ The solution used Tableau and separated findings on cost distribution, demograph
 
 The dataset showed **associations** between costs and variables such as age, smoking and BMI. Treat them as findings from that analysis: they do not by themselves establish causation or replace clinical evaluation. The project shows how to move from a raw table to questions and communicable findings while keeping interpretive limits visible.
 
-## From original columns to questions
+## Three questions before the charts
 
-The work used demographic, health and geographic information alongside costs. The student created columns such as **age group**, BMI category and cost level, then explored them with Excel statistics and charts. Categories enable group comparisons but can hide differences within groups, so thresholds and definitions should be stated.
+The project brief began with importing and exploring the dataset in Excel. One instruction was to formulate **at least three questions** to guide the analysis. The data combined demographic and lifestyle characteristics with insurance costs: before making a dashboard, the question helps identify useful columns and meaningful comparisons.
 
-The solution also examined the highest-cost insured people and a cost distribution with a tail towards high values. This is a reason not to rely on the mean alone: comparing it with the median and distribution helps interpret skewed data.
+Exploration included statistics, distinct values and preliminary charts, with observations recorded in a document. The next stage added cleaning and variables such as age and BMI categories. Thresholds are not merely visual details: they change the group in which a person is counted and need justification.
 
-Possible initiatives discussed, such as smoking-cessation support, were ideas for evaluation rather than effects established by the dataset. Turning an association into a decision would require further checks and appropriate expertise.
+## From pivot tables to interpretation
+
+The brief proposed at least three pivot tables with charts suited to each comparison and a dashboard with different visualisations and filters. One reviewed solution had a worksheet for minimum, maximum, mean, median and standard deviation; others explored groups and higher costs.
+
+The final documentation was meant to connect operations, findings and possible actions. Keep the levels separate: data describes the sample, interpretation offers a reading, and a recommendation proposes an intervention. An association between cost and a characteristic does not by itself prove a particular saving would follow from changing that characteristic.
+
+## What to check in the dashboard
+
+The visualisations were organised by cost distribution, demographics, lifestyle and combinations of variables. This avoids relying on one average. With a long-tailed distribution, a few high-cost cases can influence the mean; compare it with the median and distribution chart.
+
+One exploratory table highlighted the ten highest-cost insured people in the sample. It can suggest questions about extreme cases, but does not automatically represent everyone. State filters and sorting criteria when moving from individual records to groups.
+
+The final report connects results back to the three opening questions. Document possible recommendations as hypotheses, distinguishing them from observations and checks needed before a decision.
 
 [Watch the Data Masters video](https://www.youtube.com/watch?v=Wl6HI-Xp_g8)
 

@@ -14,13 +14,25 @@ Una volta preparati i fogli, li ho inseriti in **contenitori** della dashboard. 
 
 La parte estetica conta, ma viene dopo la verifica dei dati e delle aggregazioni: un indicatore ben posizionato deve anche misurare ciò che il lettore pensa che misuri. Il risultato migliore nasce dall’equilibrio tra chiarezza della domanda, correttezza dei calcoli e leggibilità.
 
-## Filtrare e confrontare le visualizzazioni
+## Costruire e ordinare una prima vista
 
-Nella live ho mostrato come applicare un filtro per selezionare un gruppo di giocatori, ad esempio una selezione dei primi dieci, e come ordinare i risultati. La scelta del filtro influenza anche il significato dei KPI: se l’indicatore mostra gol o minuti, bisogna sapere se si riferisce a tutti i giocatori o soltanto al gruppo selezionato.
+La dimostrazione partiva da dati sui giocatori. In Tableau ho selezionato i campi necessari a una prima visualizzazione e mostrato come applicare un filtro per restringere il numero di nomi, ad esempio ai primi dieci. Un elenco filtrato va poi ordinato secondo la misura che interessa: un top per gol non coincide necessariamente con un top per minuti giocati.
 
-Ho inoltre confrontato visualizzazioni diverse per le stesse misure e personalizzato colori e dettagli, usando come esempio cartellini gialli e rossi. Cambiare grafico può mettere in evidenza aspetti differenti, ma è utile solo se il tipo scelto aiuta la domanda che ci siamo posti.
+Ho anche mostrato il cambio di orientamento di un grafico a barre. L’operazione può sembrare estetica, ma influenza la leggibilità: quando i nomi sono lunghi, le barre orizzontali possono lasciare più spazio alle etichette. La scelta va comunque controllata rispetto alla misura rappresentata e ai filtri attivi.
 
-Per assemblare la pagina, i fogli sono stati inseriti in contenitori e i KPI distribuiti affiancati. Togliere titoli ripetitivi e impostare etichette leggibili aiuta a far percepire la gerarchia: prima i numeri principali, poi il dettaglio necessario per interpretarli.
+## KPI, dettagli e contenitori
+
+Per gli indicatori ho creato fogli separati, ad esempio per gol, assist e minuti, assegnando nomi riconoscibili. Duplicare un foglio può accelerare la costruzione di un indicatore simile, ma richiede di verificare che filtri e aggregazioni ereditati siano ancora appropriati. Anche i dettagli mostrati passando il puntatore possono aiutare, purché il lettore capisca a quale elemento si riferiscono.
+
+Nella dashboard ho usato contenitori verticali e orizzontali per disporre titolo, KPI e grafici. Un contenitore orizzontale permette di affiancare gli indicatori e distribuirli in modo uniforme; uno verticale aiuta a organizzare blocchi successivi. Nella live ho infine modificato etichette e colori, per esempio associando i cartellini alle rispettive tonalità. Sono dettagli utili quando rafforzano la lettura, dopo aver controllato i dati sottostanti.
+
+## Dalla selezione dei giocatori alla dashboard
+
+Nel foglio iniziale ho applicato un filtro sui giocatori e mostrato l’ordinamento crescente o decrescente. Se si seleziona un gruppo «top», occorre chiarire secondo quale misura viene definito: il filtro e la misura visualizzata concorrono entrambi al risultato. Il cambio tra barre verticali e orizzontali consente poi di adattare la vista allo spazio e alle etichette.
+
+Un secondo esempio riguardava i cartellini. Ho mostrato come cambiare tipo di grafico e colori, mantenendo le stesse misure. La differenza importante è la domanda che la vista aiuta a porre: una rappresentazione può rendere immediato il confronto tra categorie, un’altra evidenziare meglio la distribuzione. Il tooltip può aggiungere dettagli, ma non dovrebbe essere l’unico luogo in cui chiarire una misura fondamentale.
+
+Infine, nella pagina della dashboard, ho inserito i fogli in contenitori. La disposizione verticale organizza i blocchi dall’alto in basso; quella orizzontale affianca, per esempio, i KPI. Controllare la dimensione dei fogli e rimuovere titoli ripetitivi rende più chiaro il percorso di lettura senza modificare i calcoli.
 
 [Guarda il video su Data Masters](https://www.youtube.com/watch?v=Kzc2-YTEC4s)
 

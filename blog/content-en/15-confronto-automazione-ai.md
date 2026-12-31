@@ -14,13 +14,25 @@ The tools took different approaches. Manus and Cortex were shown with request- a
 
 The choice depends on the control needed, available integrations and setup work. Data handling matters too: when third-party services are involved, understand where information travels and which conditions apply.
 
-## The same request across tools
+## How the case study was prepared
 
-The use case started with local-business information collected through an external service. In the Cortex test I uploaded a CSV and requested only records with an email address before creating drafts. In n8n the process was expressed as steps, including a loop over records and a prompt using available fields.
+The test used restaurant-business information to prepare personalised automation proposals. Data from an external service could include business name, additional information and, where available, an email address. Before generating drafts, decide which records contain the minimum information to process.
 
-The prompt described the audience, problem and proposed action. This gives drafts structure but does not guarantee a generated sentence is true of a business: check each reference against the collected data.
+The Manus comparison exposed a concrete limitation of the configuration shown: a direct connector to the collection service was unavailable in the interface used. Passing data as a file, uploaded to the conversation or accessible through Drive, was discussed instead. The demo created Gmail drafts through an integration; creating a draft differs from sending it and permits review.
 
-The Make discussion also distinguished **workflow operations from model usage**: processing many records and calling a model can affect consumption differently depending on the plan and services. Before scaling to many contacts, test a few cases and check actual results and costs.
+## Comparing control and consumption
+
+With Cortex I showed CSV upload and filtering for records with email addresses. In n8n the loop, fields and model instructions were visible steps. The prompt requested a proposal adapted to the recipient, but the text still needed review: vague information or unsupported assumptions can sound persuasive without being correct.
+
+In the Make discussion we also considered the cost of operations across records and model usage. This is not a permanent price comparison: plans and rates change. The useful method is to measure a small sample, inspect the output and identify the human work that remains.
+
+## What differs across the four tools
+
+In the Manus demo, one challenge was getting collected data into the system because the direct connector was unavailable in the shown interface. A file could be uploaded or made accessible through Drive. Gmail integration created drafts: distinguish that step from text generation and from any later send.
+
+Cortex received the CSV and filtered records with email addresses. In Giuseppe’s Make test, integrations and execution/error visibility offered more control. In n8n I showed a loop passing each business’s data to the model with instructions about audience and proposal content.
+
+The comparison reflects the configurations and versions shown. For your own process, repeat the same task on a small sample: check data access, draft quality, required intervention and operations consumed. A generic ranking reveals less than a test of the actual workflow.
 
 [Watch the Data Masters video](https://www.youtube.com/watch?v=Ony7sNkwvKM)
 

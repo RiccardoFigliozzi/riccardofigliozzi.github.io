@@ -16,13 +16,25 @@ Durante una prova ho incontrato problemi nella configurazione dell’**ambiente*
 
 Design affronta invece un problema visivo: definire struttura, componenti e aspetto di un’interfaccia. Le domande iniziali aiutano a precisare il contesto prima di generare una proposta. Che si tratti di un report o di un mockup, il lavoro non finisce con la prima generazione: osservare il risultato, chiarire cosa non funziona e iterare fa parte del processo.
 
-## Permessi, piano di lavoro e revisione
+## Preparare la cartella e controllare il piano
 
-Nel caso mostrato ho assegnato a Cowork una cartella con file CSV. L’interfaccia avvertiva che l’accesso alla cartella poteva consentire operazioni sui file: scegliere la cartella e controllare le autorizzazioni fa quindi parte della configurazione, prima ancora dell’analisi. Nella live ho suggerito di valutare l’approvazione delle singole operazioni quando si vuole mantenere un controllo più stretto.
+Nel caso mostrato ho dato a Cowork una cartella locale che conteneva CSV. Prima dell’accesso, l’interfaccia avvertiva che l’applicazione avrebbe potuto operare sui file della cartella. Questo dettaglio cambia il modo di preparare il lavoro: conviene sapere quali documenti sono inclusi e quali autorizzazioni si concedono. Nel video ho mostrato la scelta tra approvare una singola operazione e consentire comportamenti più automatici.
 
-Dopo un primo report ho chiesto una dashboard con filtri per anno e metrica; successivamente ho richiesto anche una vista Kanban delle attività. La sequenza mostra come il risultato possa crescere per iterazioni: prima si verifica la base, poi si aggiunge una funzione e si controlla che sia utile e funzionante.
+La richiesta comprendeva analisi dei dati, produzione di un report e successiva dashboard. Cowork ha organizzato il compito in passaggi. Un piano aiuta a vedere che cosa il sistema intende fare, ma va letto insieme ai risultati: se il report usa un indicatore inatteso o un filtro non restituisce i valori previsti, occorre tornare sulla richiesta e controllare i dati di partenza.
 
-La preparazione tecnica ha inciso sulla prova. Quando l’ambiente non risultava pronto, ho controllato lo spazio disponibile e riprovato la configurazione prima di proseguire. È un promemoria pratico: se l’agente continua a ripetere operazioni senza arrivare al risultato, può servire controllare l’ambiente, non soltanto riscrivere il prompt.
+## Iterare sulla dashboard e affrontare gli errori
+
+Dopo il report, ho chiesto una dashboard con filtri per anno e metrica, ad esempio fatturato e ordini. In una fase successiva ho richiesto una vista Kanban per organizzare le attività nei mesi successivi. La sequenza mostra un vantaggio del lavoro iterativo: si può partire dall’analisi, verificare ciò che emerge e aggiungere un’interfaccia solo quando è chiaro quali informazioni devono comparire.
+
+Nel corso della prova l’ambiente di esecuzione non era pronto. Ho mostrato la verifica dello spazio disponibile e il controllo della possibilità di usare l’ambiente necessario alle librerie. Se l’applicazione ripete tentativi senza progredire, può essere utile interrompere e controllare queste condizioni prima di continuare: è diverso dal chiedere semplicemente un altro output.
+
+## Quali risultati chiedere e come verificarli
+
+Nella prova sui CSV, il report doveva spiegare i passaggi dell’analisi e raccogliere informazioni rilevanti; solo in seguito ho chiesto una dashboard. Separare le richieste consente di controllare una prima versione prima di aggiungere filtri, grafici e viste operative. Se la dashboard mostra fatturato e ordini, per esempio, il lettore deve poter capire a quali dati e periodo si riferiscono quelle misure.
+
+La vista Kanban è stata aggiunta dopo la dashboard, con attività distribuibili nel tempo. Anche qui è utile distinguere una proposta generata da un piano già approvato: prima di usarla occorre controllare attività, priorità e date. La dimostrazione di Design affrontava invece l’aspetto dell’interfaccia; è una fase diversa dal verificare la correttezza dei dati nel report.
+
+I controlli sull’ambiente mostravano un ultimo aspetto pratico: se non c’è spazio sufficiente o l’ambiente non è pronto, l’attività può fermarsi prima dell’analisi. Verificare questi prerequisiti e i permessi della cartella aiuta a capire se il problema riguarda la configurazione oppure il contenuto della richiesta.
 
 [Guarda il video su Data Masters](https://www.youtube.com/watch?v=qyRQ-9vISag)
 

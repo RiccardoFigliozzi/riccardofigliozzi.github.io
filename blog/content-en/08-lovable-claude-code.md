@@ -14,13 +14,25 @@ Lovable can help produce an initial version quickly, including for people who do
 
 I also considered a mixed workflow: start with a prototype, then continue on the code with a coding agent. Initial speed does not replace checking the features and configuration required to make an application usable.
 
-## What the comparison built
+## What to clarify before generating
 
-The live comparison used a study-platform project. In Lovable, after questions and plan approval, the system prepared a Supabase database and components for authentication and storage. The initial result still needed checks and changes: a generated page or proposed configuration does not guarantee every feature is complete.
+I used the same study-platform idea to compare the tools. In the Lovable demonstration, initial questions surfaced the audience, features and interface style. I asked for a more professional result, less like a generic template. Approving the plan before building provided a checkpoint for the initial choices.
 
-With Claude Code I used a brainstorming skill to clarify context and checked the application through a preview. Steps shown included creating a test user and fixing issues in features such as quizzes and video calls.
+Generation involved multiple components: database, authentication, storage and interface. I noted that an initial result can still contain blank pages, errors or features needing revision. Useful testing goes beyond the first screen: open sections, follow intended paths and check what happens when someone actually uses them.
 
-Finally I requested documentation of the **stack and architecture** and deployment guidance. The document listed configuration still needed, including database, authentication and storage: a deployment plan is useful, but is not the same as a production-ready app.
+## Subsequent checks with Claude Code
+
+In the second approach, the brainstorming skill asked about the educational context and desired features. After generation I used a preview to inspect the product and address quiz and video-call issues. The agent created a test user: an example of iteration, not proof that every behaviour was covered.
+
+I also requested a README covering components and stack, and a document about deployment configuration. Recording what remains is useful between prototype and next stage: it distinguishes a demonstrated feature from a dependency that still needs setup.
+
+## Check the prototype’s components
+
+The Lovable study platform included more than a landing page: database, authentication, storage and app features. I noted that blank pages or errors can remain even when the first screen looks complete. Follow the intended user operations and inspect each connected screen.
+
+With Claude Code I addressed quiz and video-call problems through a preview. A test user helped observe application behaviour, not just generated code. Feedback could then identify the specific function and point in the flow that did not behave as expected.
+
+The README and deployment notes capture a different kind of information: components, stack and settings needed later. They help resume work, but should be compared with the project’s actual state before being treated as definitive.
 
 [Watch the Data Masters video](https://www.youtube.com/watch?v=NlNx-PaZRoY)
 

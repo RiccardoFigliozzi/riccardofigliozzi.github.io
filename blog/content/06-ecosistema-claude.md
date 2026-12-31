@@ -16,13 +16,25 @@ Claude Design è stato invece presentato come ambiente per esplorare interfacce 
 
 La distinzione utile è nel risultato desiderato: una risposta, un insieme di documenti, un’applicazione o un prototipo visivo richiedono modi diversi di lavorare e controlli diversi.
 
-## Un esempio di skill per un report di progetto
+## Chat e Cowork: differenze nella richiesta
 
-Nella dimostrazione ho chiesto di creare una skill per monitorare l’avanzamento di progetti aziendali. Prima di produrre il risultato, lo strumento ha posto domande sul formato desiderato, sul contesto e sull’opportunità di predisporre casi di prova. Ho scelto un documento Word e la presenza di esempi da usare per la verifica.
+Una richiesta in chat può essere sufficiente quando voglio discutere un problema o chiedere una spiegazione. Nel caso mostrato con Cowork, invece, l’obiettivo comprendeva più risultati e più passaggi: leggere una cartella, analizzare CSV, pulire i dati, creare una dashboard e documentare il lavoro. Per questo era utile indicare esplicitamente quali file produrre e quale contenuto aspettarsi dal report.
 
-Questo passaggio è utile perché rende esplicite decisioni che un prompt generico potrebbe lasciare implicite. Dopo aver ricevuto il report ho potuto chiedere sezioni aggiuntive e rifinire l’output. La skill non elimina la revisione: rende più chiaro il processo da ripetere.
+La distinzione emerge anche dal piano: nella dimostrazione Cowork organizzava le attività e poteva aggiungere passaggi quando incontrava qualcosa da approfondire. Questo aiuta a seguire l’avanzamento, ma il piano non sostituisce la verifica dei dati né garantisce che l’interpretazione sia corretta. Un buon controllo consiste nel confrontare alcune misure del report con i CSV di partenza e verificare i filtri della dashboard.
 
-Nel caso Cowork, invece, la cartella iniziale conteneva CSV e la richiesta prevedeva pulizia, dashboard HTML e report PDF con i passaggi effettuati e le informazioni rilevanti. Specificare i **file attesi** nel compito rende più semplice verificare se il lavoro è completo.
+## Dalla dashboard alla bacheca
+
+Nell’esempio con Claude Code il punto di partenza era un report di analisi e-commerce. Ho chiesto di trasformare le attività individuate in una bacheca Kanban locale, con colonne e possibilità di spostare i task. Il prototipo era composto da HTML, CSS e JavaScript: poteva quindi essere aperto sul computer e modificato successivamente.
+
+La dimostrazione su Design aveva un obiettivo diverso: ragionare sull’interfaccia di una piattaforma per imparare le lingue, partendo da un mockup mobile. In un caso il risultato atteso era uno strumento operativo; nell’altro una proposta visiva da valutare. Formulare prima il tipo di consegna aiuta a scegliere l’ambiente e a giudicare il risultato senza scambiare un mockup per un’applicazione completa.
+
+## Skill, esempi e controllo del risultato
+
+La skill mostrata nella live serviva a strutturare il tracciamento di progetti aziendali. Durante la configurazione mi è stato chiesto se volessi un documento Word e se predisporre esempi di prova. Sono domande utili perché costringono a specificare il formato e il modo in cui si valuterà il risultato, aspetti che un’istruzione come «fammi un report» lascia aperti.
+
+Dopo la prima versione ho chiesto di aggiungere sezioni: anche con una skill riutilizzabile rimane quindi una fase di confronto tra ciò che è stato richiesto e ciò che è stato prodotto. Lo stesso vale per il report sui CSV: documentare i passaggi di pulizia permette di capire quali trasformazioni hanno preceduto la dashboard.
+
+Nel passaggio a Claude Code, invece, il report diventava l’input di una bacheca di attività. La possibilità di spostare i task nella Kanban è una funzione da verificare separatamente dall’aspetto visivo. In questo modo si distinguono il file generato, l’analisi da cui deriva e il comportamento dell’interfaccia.
 
 [Guarda il video su Data Masters](https://www.youtube.com/watch?v=rtrXKeGcCmM)
 
