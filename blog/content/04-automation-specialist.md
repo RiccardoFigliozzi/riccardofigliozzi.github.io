@@ -16,6 +16,14 @@ Una demo funzionante è solo un punto di partenza. Per capire se il processo por
 
 Portare un workflow nell’attività quotidiana richiede anche attenzione a dati aziendali, permessi e rischi legati alle istruzioni ricevute dai modelli. Una buona automazione rende chiaro chi la controlla, quali informazioni usa e quando serve un intervento umano. L’obiettivo è costruire un processo affidabile, non semplicemente aggiungere AI a ogni passaggio.
 
+## Trigger, condizioni e azioni
+
+Prima di aprire una piattaforma, nella live abbiamo distinto tre elementi del disegno di un workflow. Il **trigger** è l’evento che lo avvia; una condizione decide quale percorso seguire; le azioni eseguono i passaggi successivi. API e webhook permettono poi ai sistemi coinvolti di scambiare informazioni. Descrivere questi elementi aiuta a capire se il processo è ripetibile e dove serve un controllo.
+
+Un esempio citato è l’arrivo di un’email con allegati: il messaggio avvia il flusso, i documenti vengono analizzati e le informazioni estratte alimentano un’operazione successiva. Prima di automatizzarlo conviene chiarire quali allegati aspettarsi, quale output serve e come gestire i casi che non seguono il percorso previsto.
+
+Nel confronto abbiamo anche distinto il lavoro **prima e dopo la demo**: mappare e documentare il processo all’inizio; valutare risultati e impatto una volta che viene usato. Sono queste verifiche a rendere significativo il confronto tra tempo iniziale e tempo impiegato dopo l’automazione.
+
 [Guarda il video su Data Masters](https://www.youtube.com/watch?v=2fE_fJgkD6I)
 
 ## Continua a leggere

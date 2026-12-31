@@ -1,4 +1,4 @@
-﻿# Local AI agents: where to start
+# Local AI agents: where to start
 
 Running an **AI agent** on your own computer lets you experiment with models and tools without necessarily relying on a remote service for every step. In the live session I demonstrated tests with agents and **local models**, comparing them with cloud tools.
 
@@ -15,6 +15,14 @@ Model choice depends on **hardware** and available time. In one test, a larger m
 ## One experiment at a time
 
 Start with a bounded task, inspect which files and tools are accessible, and compare quality and speed with other solutions. Local execution may provide greater control over the environment, but **permissions**, connections and configured services remain part of the design.
+
+## Compare the same task across models
+
+In the live session I gave an agent documents to read for an operational brief. The flow showed a file-reading tool and task planning before the output. Repeating a similar request across models helps compare not only final text but also speed and tool-use capability.
+
+The machine matters: available memory, GPU and disk space affect which models can load and how quickly they respond. I stopped a test with a larger model after a long wait. The test is useful because it exposes an operational limit rather than only the best result.
+
+We also discussed **plugins** for capabilities such as web search. They are additional components, so their source and permissions deserve attention; being able to install one does not mean every project needs it.
 
 [Watch the Data Masters video](https://www.youtube.com/watch?v=A8IH7335DGc)
 

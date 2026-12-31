@@ -14,6 +14,14 @@ Una volta preparati i fogli, li ho inseriti in **contenitori** della dashboard. 
 
 La parte estetica conta, ma viene dopo la verifica dei dati e delle aggregazioni: un indicatore ben posizionato deve anche misurare ciò che il lettore pensa che misuri. Il risultato migliore nasce dall’equilibrio tra chiarezza della domanda, correttezza dei calcoli e leggibilità.
 
+## Filtrare e confrontare le visualizzazioni
+
+Nella live ho mostrato come applicare un filtro per selezionare un gruppo di giocatori, ad esempio una selezione dei primi dieci, e come ordinare i risultati. La scelta del filtro influenza anche il significato dei KPI: se l’indicatore mostra gol o minuti, bisogna sapere se si riferisce a tutti i giocatori o soltanto al gruppo selezionato.
+
+Ho inoltre confrontato visualizzazioni diverse per le stesse misure e personalizzato colori e dettagli, usando come esempio cartellini gialli e rossi. Cambiare grafico può mettere in evidenza aspetti differenti, ma è utile solo se il tipo scelto aiuta la domanda che ci siamo posti.
+
+Per assemblare la pagina, i fogli sono stati inseriti in contenitori e i KPI distribuiti affiancati. Togliere titoli ripetitivi e impostare etichette leggibili aiuta a far percepire la gerarchia: prima i numeri principali, poi il dettaglio necessario per interpretarli.
+
 [Guarda il video su Data Masters](https://www.youtube.com/watch?v=Kzc2-YTEC4s)
 
 ## Continua a leggere

@@ -1,4 +1,4 @@
-﻿# Machine learning and health data: the fairness problem
+# Machine learning and health data: the fairness problem
 
 A model can perform well overall and behave differently across groups of people. The project discussed in the live session explored this question with historical data on US hospital admissions of patients with diabetes, studying **readmission prediction**.
 
@@ -15,6 +15,14 @@ One solution compared a version without direct **demographic information** again
 No single number resolves the question. Choosing a fairness criterion also requires attention to clinical context: observed differences between groups do not automatically have the same interpretation in every situation.
 
 The exercise shows why accuracy, data quality and **fairness** should be assessed together. A result on historical data remains an experimental analysis, not a clinical recommendation.
+
+## One dataset challenge: the rare class
+
+The brief distinguished readmissions within 30 days from the rest. The live session noted that within-30-day cases represented about **11%** of admissions in the dataset: an imbalanced target. Overall accuracy can hide behaviour on the less frequent class; confusion matrices, discussed in the video, help expose different error types.
+
+Repeated patients require care too. If admissions for the same patient enter both training and evaluation data without a considered split, the comparison can be misleading. Handling repeated records and splitting data should therefore be designed and documented together.
+
+The solution grouped features by themes including admission conditions, treatment and clinical history. Fairlearn was also mentioned as a fairness-analysis tool. Metric choice still depends on the clinical question and groups considered.
 
 [Watch the Data Masters video](https://www.youtube.com/watch?v=pTSDehvFGkM)
 

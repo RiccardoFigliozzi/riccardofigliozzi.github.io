@@ -51,6 +51,9 @@
 <p>After the operation, the workflow sends a confirmation on Telegram. During development I encountered Markdown formatting errors and cleaned up characters to make the message compatible with the selected configuration.</p>
 <p>In the demonstration I created an event, changed its time with a voice message, added a task and deleted the event. One useful detail: deleting the event did not automatically delete the task. That second operation would require a dedicated tool or a manual action.</p>
 <p>Once the workflow is published, executions can be reviewed in the relevant n8n section. The project is a starting point to adapt: connect a simple interface such as Telegram to tools that perform real operations, keep the steps visible and verify the results.</p>
+<h2>How the workflow branches are configured</h2>
+<p>In the voice branch, the condition checks for Telegram’s voice-message type field. The next node uses the file ID to download it before passing it to transcription. In the text branch, an edit-fields node prepares the <code>text</code> value. Test each path separately before connecting the agent: missing data is easier to locate.</p>
+<p>For calendar retrieval, the demonstration limited the interval to <strong>one week</strong>. This is a design choice: retrieving every available appointment can provide more information than needed. Updating or deleting an event requires the correct event ID; memory can help with the conversation, but the result should still be checked in the calendar.</p>
 <p><strong>Reference video on Data Masters:</strong> <a href="https://www.youtube.com/watch?v=jHoNEI-oNH8" target="_blank" rel="noopener noreferrer">Original YouTube video</a>.</p>
 <h2>Continue reading</h2>
 <ul>

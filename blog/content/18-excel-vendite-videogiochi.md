@@ -14,6 +14,14 @@ Le **tabelle pivot** permettono di riassumere rapidamente le vendite per piattaf
 
 Dai riepiloghi si possono creare grafici e disporli in una **dashboard**. La forma visiva aiuta a confrontare le categorie, ma il risultato resta legato ai controlli fatti prima: un grafico ordinato non corregge dati importati o interpretati male.
 
+## Due controlli che cambiano l’analisi
+
+Durante l’importazione ho mostrato che Excel può interpretare in modo diverso numeri, testo e separatori decimali. Nel dataset, il nome di una piattaforma composto da cifre doveva essere trattato come **categoria testuale**, non come quantità. Se il tipo è sbagliato, anche filtri e aggregazioni possono diventare fuorvianti.
+
+Un altro esempio riguardava gli anni mancanti: nell’estrazione mostrata erano presenti 271 righe con anno non disponibile. La scelta non era semplicemente cancellarle tutte. Abbiamo discusso la possibilità di cercare il dato, conservarlo come mancante e annotarlo, oppure prendere altre decisioni coerenti con la domanda. Inserire un anno medio creerebbe invece un valore non osservato.
+
+Dopo questi controlli ho costruito pivot per vendite per anno e piattaforma e poi grafici. La sequenza è utile perché separa le domande sui dati dalle scelte di presentazione: la dashboard arriva dopo aver capito che cosa è stato importato.
+
 [Guarda il video su Data Masters](https://www.youtube.com/watch?v=-rLVr7bMpm4)
 
 ## Continua a leggere

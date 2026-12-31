@@ -26,6 +26,10 @@
 <h2>Interfaces and control</h2>
 <p>The tools took different approaches. Manus and Cortex were shown with request- and agent-oriented interfaces; Make and n8n exposed more explicit workflows and steps. In n8n, the record loop and prompt for the drafts were part of the visible configuration.</p>
 <p>The choice depends on the control needed, available integrations and setup work. Data handling matters too: when third-party services are involved, understand where information travels and which conditions apply.</p>
+<h2>The same request across tools</h2>
+<p>The use case started with local-business information collected through an external service. In the Cortex test I uploaded a CSV and requested only records with an email address before creating drafts. In n8n the process was expressed as steps, including a loop over records and a prompt using available fields.</p>
+<p>The prompt described the audience, problem and proposed action. This gives drafts structure but does not guarantee a generated sentence is true of a business: check each reference against the collected data.</p>
+<p>The Make discussion also distinguished <strong>workflow operations from model usage</strong>: processing many records and calling a model can affect consumption differently depending on the plan and services. Before scaling to many contacts, test a few cases and check actual results and costs.</p>
 <p><a href="https://www.youtube.com/watch?v=Ony7sNkwvKM" target="_blank" rel="noopener noreferrer">Watch the Data Masters video</a></p>
 <h2>Continue reading</h2>
 <ul>

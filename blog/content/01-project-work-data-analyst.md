@@ -48,6 +48,12 @@ Una documentazione può essere essenziale oppure più articolata. Nell’esempio
 
 Questa attenzione serve anche quando si costruisce un portfolio. Un progetto documentato permette di mostrare non solo che si conoscono Python o uno strumento di BI, ma anche come si affronta un problema: dalla raccolta dei dati alla comunicazione delle conclusioni.
 
+## Cosa rende utile la consegna
+
+Nel caso discusso, il risultato non era soltanto la dashboard. La consegna comprendeva anche il **notebook o lo script Python**, il file o il collegamento al report e una documentazione che spiegasse obiettivi e passaggi. Questo permette di risalire dalle visualizzazioni alle operazioni che hanno prodotto i dati.
+
+Una delle soluzioni mostrava, oltre all’estrazione, una prima esplorazione con Pandas. Un’altra documentava lo schema relazionale e le misure usate nel report Power BI. Sono scelte diverse dalla traccia minima: il loro valore sta nel chiarire che cosa è stato aggiunto e perché, non nell’aumentare il numero di strumenti utilizzati.
+
 **Video di riferimento su Data Masters:** [Python, API, Data Cleaning & Data Storytelling: scopri un vero project work per Data Analyst](https://www.youtube.com/watch?v=KfajLR944_8).
 
 ## Continua a leggere

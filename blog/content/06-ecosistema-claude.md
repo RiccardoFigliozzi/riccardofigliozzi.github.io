@@ -16,6 +16,14 @@ Claude Design è stato invece presentato come ambiente per esplorare interfacce 
 
 La distinzione utile è nel risultato desiderato: una risposta, un insieme di documenti, un’applicazione o un prototipo visivo richiedono modi diversi di lavorare e controlli diversi.
 
+## Un esempio di skill per un report di progetto
+
+Nella dimostrazione ho chiesto di creare una skill per monitorare l’avanzamento di progetti aziendali. Prima di produrre il risultato, lo strumento ha posto domande sul formato desiderato, sul contesto e sull’opportunità di predisporre casi di prova. Ho scelto un documento Word e la presenza di esempi da usare per la verifica.
+
+Questo passaggio è utile perché rende esplicite decisioni che un prompt generico potrebbe lasciare implicite. Dopo aver ricevuto il report ho potuto chiedere sezioni aggiuntive e rifinire l’output. La skill non elimina la revisione: rende più chiaro il processo da ripetere.
+
+Nel caso Cowork, invece, la cartella iniziale conteneva CSV e la richiesta prevedeva pulizia, dashboard HTML e report PDF con i passaggi effettuati e le informazioni rilevanti. Specificare i **file attesi** nel compito rende più semplice verificare se il lavoro è completo.
+
 [Guarda il video su Data Masters](https://www.youtube.com/watch?v=rtrXKeGcCmM)
 
 ## Continua a leggere

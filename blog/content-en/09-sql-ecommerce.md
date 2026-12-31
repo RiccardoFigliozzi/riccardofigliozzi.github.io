@@ -1,4 +1,4 @@
-﻿# Analysing e-commerce with SQL and business intelligence
+# Analysing e-commerce with SQL and business intelligence
 
 A sales report becomes more useful when we can trace how its data was organised, checked and aggregated. In the project presented in the live session, the process started with several **e-commerce** datasets, passed through **PostgreSQL** and ended in a **dashboard**.
 
@@ -17,6 +17,14 @@ Checks included looking for **duplicates** and analysing **outliers**. Minimum, 
 In the report, key KPIs appeared first and charts provided detail. Dashboard quality also depends on the questions it answers: an indicator is more useful when readers understand what it measures and how it was calculated.
 
 The project shows that SQL, exploratory analysis and visualisation are parts of the same work. Documentation connects the decisions and makes results easier to understand and discuss.
+
+## Keys and delivery times
+
+One solution checked which fields uniquely identified rows before assigning keys. Order items, for example, used a **composite key** combining the order ID and item ID. Payments could also require more than one field. An incorrect key can distort subsequent relationships and aggregations.
+
+The report also created time variables: actual delivery days, estimated days and time between acceptance and dispatch. These derived fields support logistics questions. Their definitions must remain clear, and expected times must be distinguished from actual ones.
+
+The dashboard reused a similar visual structure across pages: the indicators changed, while the consistent organisation made different analyses easier to compare.
 
 [Watch the Data Masters video](https://www.youtube.com/watch?v=uN6PuRfyVUw)
 

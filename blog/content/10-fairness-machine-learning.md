@@ -16,6 +16,14 @@ Non esiste un unico numero capace di risolvere la questione. Anche la scelta del
 
 Questo tipo di esercizio mostra perché precisione, qualità dei dati e **fairness** vadano valutate insieme. Un risultato su dati storici resta un’analisi sperimentale, non una raccomandazione clinica.
 
+## Uno dei problemi del dataset: la classe rara
+
+La traccia chiedeva di distinguere le riammissioni entro 30 giorni dalle altre. Nella live è stato osservato che i casi entro 30 giorni erano circa **l’11%** dei ricoveri nel dataset: un target sbilanciato. In una situazione simile, un valore complessivo di accuratezza può nascondere il comportamento sulla classe meno frequente; le matrici di confusione, discusse nel video, aiutano a vedere i diversi tipi di errore.
+
+Un’altra attenzione riguarda i pazienti presenti più volte. Se ricoveri dello stesso paziente finiscono senza criterio sia nei dati di addestramento sia in quelli di valutazione, il confronto può essere fuorviante. La gestione dei record ripetuti va quindi progettata e documentata insieme alla separazione dei dati.
+
+Nella soluzione presentata, le caratteristiche sono state raggruppate per temi, tra cui condizioni del ricovero, terapia e storia clinica. È stato inoltre citato Fairlearn come strumento per l’analisi di fairness. La scelta delle metriche resta legata alla domanda clinica e ai gruppi considerati.
+
 [Guarda il video su Data Masters](https://www.youtube.com/watch?v=pTSDehvFGkM)
 
 ## Continua a leggere

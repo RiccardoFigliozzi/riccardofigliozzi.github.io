@@ -26,6 +26,10 @@
 <h2>Pivot tables and charts</h2>
 <p><strong>Pivot tables</strong> quickly summarise sales by platform, year or title. Fields and aggregations can be changed, for example from sum to average, checking each time that the measure makes sense for the question.</p>
 <p>Summaries can be turned into charts and arranged on a <strong>dashboard</strong>. Visual form helps compare categories, but the result still depends on earlier checks: a tidy chart does not fix badly imported or misinterpreted data.</p>
+<h2>Two checks that affect the analysis</h2>
+<p>During import I showed that Excel may interpret numbers, text and decimal separators differently. A platform name made of digits needed to be treated as a <strong>text category</strong>, not a quantity. A wrong type can make filters and aggregations misleading.</p>
+<p>Another example concerned missing years: the extract shown contained 271 rows without a year. Automatically deleting them was not the only choice. We discussed looking up the value, retaining it as missing with a note, or making another decision consistent with the question. Inserting an average year would create an unobserved value.</p>
+<p>After these checks I built pivots for sales by year and platform, then charts. The sequence separates questions about the data from presentation choices: the dashboard comes after understanding what was imported.</p>
 <p><a href="https://www.youtube.com/watch?v=-rLVr7bMpm4" target="_blank" rel="noopener noreferrer">Watch the Data Masters video</a></p>
 <h2>Continue reading</h2>
 <ul>

@@ -14,6 +14,14 @@ Gli strumenti presentavano approcci diversi. Manus e Cortex erano mostrati con i
 
 La scelta dipende dal livello di controllo necessario, dalle integrazioni disponibili e dal lavoro richiesto per configurarle. Anche la gestione dei dati conta: quando entrano in gioco servizi terzi, è necessario capire dove passano le informazioni e quali condizioni si applicano.
 
+## La stessa richiesta attraverso strumenti diversi
+
+Il caso d’uso partiva da informazioni sulle attività locali raccolte con un servizio esterno. Nella prova con Cortex ho caricato un CSV e chiesto di mantenere soltanto i record con un indirizzo email prima di produrre le bozze. In n8n il procedimento è stato espresso come una serie di passaggi, incluso un ciclo sui record e un prompt che usava i campi disponibili.
+
+Il prompt includeva indicazioni sul destinatario, sul problema da affrontare e sull’azione proposta. Questo aiuta a dare una struttura coerente, ma non garantisce che una frase generata descriva davvero il locale: ogni riferimento va controllato rispetto ai dati raccolti.
+
+Nella discussione su Make è emersa anche la distinzione tra **operazioni del flusso e uso del modello**: eseguire un passaggio su molti record e chiamare un modello può incidere sui consumi in modi diversi, secondo il piano e i servizi scelti. Prima di estendere il flusso a molti contatti conviene provare su pochi casi e verificare sia i risultati sia i costi effettivi.
+
 [Guarda il video su Data Masters](https://www.youtube.com/watch?v=Ony7sNkwvKM)
 
 ## Continua a leggere

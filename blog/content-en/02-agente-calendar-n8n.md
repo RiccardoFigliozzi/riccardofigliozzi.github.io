@@ -1,4 +1,4 @@
-﻿# Manage Google Calendar from Telegram with an AI agent and n8n
+# Manage Google Calendar from Telegram with an AI agent and n8n
 
 Creating an event, moving an appointment or adding a task can be quicker from a chat you already use. In the video I built an **n8n workflow** that receives text and voice messages on **Telegram**, passes them to an **AI agent** and lets it interact with **Google Calendar** and Google Tasks.
 
@@ -50,6 +50,12 @@ After the operation, the workflow sends a confirmation on Telegram. During devel
 In the demonstration I created an event, changed its time with a voice message, added a task and deleted the event. One useful detail: deleting the event did not automatically delete the task. That second operation would require a dedicated tool or a manual action.
 
 Once the workflow is published, executions can be reviewed in the relevant n8n section. The project is a starting point to adapt: connect a simple interface such as Telegram to tools that perform real operations, keep the steps visible and verify the results.
+
+## How the workflow branches are configured
+
+In the voice branch, the condition checks for Telegram’s voice-message type field. The next node uses the file ID to download it before passing it to transcription. In the text branch, an edit-fields node prepares the `text` value. Test each path separately before connecting the agent: missing data is easier to locate.
+
+For calendar retrieval, the demonstration limited the interval to **one week**. This is a design choice: retrieving every available appointment can provide more information than needed. Updating or deleting an event requires the correct event ID; memory can help with the conversation, but the result should still be checked in the calendar.
 
 **Reference video on Data Masters:** [Original YouTube video](https://www.youtube.com/watch?v=jHoNEI-oNH8).
 

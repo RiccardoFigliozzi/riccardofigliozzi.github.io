@@ -14,6 +14,14 @@ La soluzione presentata usava Tableau e separava gli approfondimenti per distrib
 
 Nel dataset discusso emergevano **associazioni** tra spese e variabili come età, fumo e BMI. È importante leggerle come risultati dell’analisi di quei dati: da sole non dimostrano un rapporto causale né sostituiscono valutazioni cliniche. Il valore del progetto è mostrare come passare da una tabella grezza a domande e risultati comunicabili, mantenendo visibili i limiti dell’interpretazione.
 
+## Dalle colonne originali alle domande
+
+Nel lavoro mostrato, i dati comprendevano informazioni demografiche, sanitarie e geografiche insieme alle spese. Lo studente ha creato colonne come **fascia d’età**, categoria BMI e livello di spesa, poi le ha esplorate con statistiche e grafici preliminari in Excel. Le categorie sono utili per confrontare gruppi, ma possono anche nascondere differenze interne: soglie e definizioni vanno dichiarate.
+
+Nella soluzione sono stati esaminati anche gli assicurati con i costi più elevati e la distribuzione delle spese, caratterizzata da una coda verso valori alti. Questo suggerisce di non affidarsi soltanto alla media: il confronto con mediana e distribuzione aiuta a leggere un campione sbilanciato.
+
+Le possibili iniziative discusse nella live, come programmi di supporto per smettere di fumare, erano spunti da valutare, non effetti dimostrati dal dataset. Prima di tradurre un’associazione in una decisione servirebbero ulteriori verifiche e competenze appropriate.
+
 [Guarda il video su Data Masters](https://www.youtube.com/watch?v=Wl6HI-Xp_g8)
 
 ## Continua a leggere

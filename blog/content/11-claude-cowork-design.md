@@ -16,6 +16,14 @@ Durante una prova ho incontrato problemi nella configurazione dell’**ambiente*
 
 Design affronta invece un problema visivo: definire struttura, componenti e aspetto di un’interfaccia. Le domande iniziali aiutano a precisare il contesto prima di generare una proposta. Che si tratti di un report o di un mockup, il lavoro non finisce con la prima generazione: osservare il risultato, chiarire cosa non funziona e iterare fa parte del processo.
 
+## Permessi, piano di lavoro e revisione
+
+Nel caso mostrato ho assegnato a Cowork una cartella con file CSV. L’interfaccia avvertiva che l’accesso alla cartella poteva consentire operazioni sui file: scegliere la cartella e controllare le autorizzazioni fa quindi parte della configurazione, prima ancora dell’analisi. Nella live ho suggerito di valutare l’approvazione delle singole operazioni quando si vuole mantenere un controllo più stretto.
+
+Dopo un primo report ho chiesto una dashboard con filtri per anno e metrica; successivamente ho richiesto anche una vista Kanban delle attività. La sequenza mostra come il risultato possa crescere per iterazioni: prima si verifica la base, poi si aggiunge una funzione e si controlla che sia utile e funzionante.
+
+La preparazione tecnica ha inciso sulla prova. Quando l’ambiente non risultava pronto, ho controllato lo spazio disponibile e riprovato la configurazione prima di proseguire. È un promemoria pratico: se l’agente continua a ripetere operazioni senza arrivare al risultato, può servire controllare l’ambiente, non soltanto riscrivere il prompt.
+
 [Guarda il video su Data Masters](https://www.youtube.com/watch?v=qyRQ-9vISag)
 
 ## Continua a leggere

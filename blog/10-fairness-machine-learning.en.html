@@ -27,6 +27,10 @@
 <p>One solution compared a version without direct <strong>demographic information</strong> against variants focused on specific characteristics. The aim was to examine how variable choices affected results and observed disparities.</p>
 <p>No single number resolves the question. Choosing a fairness criterion also requires attention to clinical context: observed differences between groups do not automatically have the same interpretation in every situation.</p>
 <p>The exercise shows why accuracy, data quality and <strong>fairness</strong> should be assessed together. A result on historical data remains an experimental analysis, not a clinical recommendation.</p>
+<h2>One dataset challenge: the rare class</h2>
+<p>The brief distinguished readmissions within 30 days from the rest. The live session noted that within-30-day cases represented about <strong>11%</strong> of admissions in the dataset: an imbalanced target. Overall accuracy can hide behaviour on the less frequent class; confusion matrices, discussed in the video, help expose different error types.</p>
+<p>Repeated patients require care too. If admissions for the same patient enter both training and evaluation data without a considered split, the comparison can be misleading. Handling repeated records and splitting data should therefore be designed and documented together.</p>
+<p>The solution grouped features by themes including admission conditions, treatment and clinical history. Fairlearn was also mentioned as a fairness-analysis tool. Metric choice still depends on the clinical question and groups considered.</p>
 <p><a href="https://www.youtube.com/watch?v=pTSDehvFGkM" target="_blank" rel="noopener noreferrer">Watch the Data Masters video</a></p>
 <h2>Continue reading</h2>
 <ul>

@@ -1,4 +1,4 @@
-﻿# Query a database with an AI agent in n8n
+# Query a database with an AI agent in n8n
 
 What happens when an **AI agent** is connected to a **database** and can also use APIs and **web search**? In the video I built an **n8n workflow** to explore the idea, starting from a chat and giving an agent a choice of tools.
 
@@ -39,6 +39,12 @@ The n8n interface lets you inspect inputs, outputs and tools involved in an exec
 Generating SQL with a model makes the workflow flexible, but queries and results still need checking. The demonstration uses a public database; applying a similar workflow to business data requires careful design of the data and operations made available.
 
 The experiment shows how to assemble an agentic system from separate components: chat, model, memory and tools with defined responsibilities. From there, test the questions the system should handle and compare results with the sources actually queried.
+
+## From schema to query: what to inspect in n8n
+
+I configured one PostgreSQL node to list tables while excluding system tables, and a second to retrieve their structure. A third accepted a query produced by the agent. This separation shows whether the agent is exploring the schema or executing a data request.
+
+The system also had an HTTP node for a source API and SerpApi for web search. During testing, asking what information was available and inspecting individual nodes made it possible to compare retrieved data with the final summary. A readable response can still omit part of the database output.
 
 **Reference video on Data Masters:** [Original YouTube video](https://www.youtube.com/watch?v=Z0VEhr8Jk00).
 

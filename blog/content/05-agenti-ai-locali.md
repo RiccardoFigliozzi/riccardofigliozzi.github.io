@@ -16,6 +16,14 @@ La scelta del modello dipende dall’**hardware** e dal tempo a disposizione. In
 
 Per iniziare conviene scegliere un compito delimitato, osservare quali file e strumenti sono accessibili e confrontare qualità e tempi con quelli di altre soluzioni. Locale può offrire maggiore controllo sull’ambiente, ma **permessi**, connessioni e servizi configurati restano parte del progetto.
 
+## Confrontare lo stesso compito su modelli diversi
+
+Nella live ho assegnato a un agente documenti da leggere per produrre un brief operativo. Il percorso mostrava l’uso di uno strumento di lettura dei file e la pianificazione delle attività prima dell’output. Ripetere una richiesta simile con modelli diversi aiuta a confrontare non solo il testo finale, ma anche tempi e capacità di usare gli strumenti.
+
+La macchina influenza il risultato: memoria disponibile, eventuale GPU e spazio su disco incidono su quali modelli si possono caricare e su quanto velocemente rispondono. Nel video ho interrotto una prova con un modello più grande dopo un’attesa prolungata: il test è utile proprio perché mostra un limite operativo, non solo il risultato migliore.
+
+Abbiamo parlato anche di **plugin** per aggiungere capacità come la ricerca web. Sono componenti ulteriori rispetto al modello e richiedono attenzione alla provenienza e ai permessi che ricevono; la possibilità di installarli non implica che siano necessari per ogni progetto.
+
 [Guarda il video su Data Masters](https://www.youtube.com/watch?v=A8IH7335DGc)
 
 ## Continua a leggere

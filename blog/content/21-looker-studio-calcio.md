@@ -16,6 +16,14 @@ L’esempio immaginava una squadra interessata a ragionare sui giocatori e sulle
 
 Looker Studio permette di organizzare questi elementi in un report, ma la scelta delle metriche resta una responsabilità di chi analizza. Una visualizzazione chiara rende più facile discutere i dati; non sostituisce la verifica della loro qualità.
 
+## Preparare la fonte prima dei grafici
+
+Nel dataset calcistico mostrato nella live, alcuni valori di mercato erano interpretati come testo e dovevano essere controllati come numeri. La stagione richiedeva invece attenzione alla conversione in una dimensione temporale. Se il tipo di dato non corrisponde al suo significato, ordinamenti e misure possono non comportarsi come previsto.
+
+Ho costruito una tabella con informazioni come posizione, paese, contratto e valore di mercato. Da questa vista preliminare si possono individuare altre domande, per esempio quali giocatori approfondire o quali contratti scadono in un determinato periodo. Un grafico a barre sui valori può poi offrire una seconda prospettiva sulla stessa fonte.
+
+La **formattazione condizionale** permette di evidenziare righe o celle che soddisfano una condizione, come una scadenza. Prima di usarla per decidere, è importante controllare valori nulli, formato delle date e definizione della regola: il colore attira l’attenzione, ma non certifica la qualità del dato.
+
 [Guarda il video su Data Masters](https://www.youtube.com/watch?v=5xUtsVtzA1Y)
 
 ## Continua a leggere

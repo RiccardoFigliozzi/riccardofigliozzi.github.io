@@ -51,6 +51,12 @@ Nella dimostrazione ho provato a creare un evento, modificarne l’orario con un
 
 Una volta pubblicato il workflow, le esecuzioni si controllano nella sezione dedicata di n8n. Questo progetto è una base da adattare alle proprie esigenze: il punto centrale è collegare un’interfaccia semplice, come Telegram, a strumenti che svolgono operazioni concrete, mantenendo visibili i passaggi e verificando i risultati.
 
+## Come sono configurati i rami nel workflow
+
+Nel ramo vocale, la condizione controlla la presenza del campo relativo al tipo di messaggio vocale ricevuto da Telegram. Il nodo successivo usa l’identificativo del file per scaricarlo; solo dopo il file viene passato al servizio di trascrizione. Nel ramo testuale, un nodo di modifica dei campi prepara invece il valore `text`. Conviene provare entrambi i percorsi separatamente prima di collegarli all’agente: così è più facile individuare dove manca un dato.
+
+Per la lettura del calendario, nella dimostrazione l’intervallo era limitato a **una settimana**. Anche questa è una scelta progettuale: recuperare ogni appuntamento disponibile può produrre più informazioni di quelle necessarie. Per aggiornare o eliminare un evento, invece, il tool deve ricevere l’identificativo dell’evento corretto; la memoria può aiutare nella conversazione, ma il risultato va comunque verificato sul calendario.
+
 **Video di riferimento su Data Masters:** [Video originale su YouTube](https://www.youtube.com/watch?v=jHoNEI-oNH8).
 
 ## Continua a leggere

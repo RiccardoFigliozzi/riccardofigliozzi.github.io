@@ -1,4 +1,4 @@
-﻿# From an API to a dashboard: an air-quality data analysis project
+# From an API to a dashboard: an air-quality data analysis project
 
 A **data analysis** project does not begin with a chart. It begins with a question, continues through data collection and validation, and only then moves to presenting the results. For an aspiring data analyst, following this process from start to finish is a practical way to test both technical skills and reasoning.
 
@@ -47,6 +47,12 @@ The dashboard allowed users to explore results by area and period. The exercise 
 Documentation can be concise or detailed. In the example presented, a document covered objectives, tools, data acquisition, code, report structure and metrics. The file format mattered less than helping the reader understand the reasoning behind the result.
 
 This also matters for a portfolio. A documented project shows not only knowledge of Python or a BI tool, but also how a problem is tackled, from data collection to communicating conclusions.
+
+## What makes the deliverable useful
+
+The result discussed was more than a dashboard. The deliverable also included the **Python notebook or script**, the report file or link, and documentation explaining objectives and steps. Together they make it possible to trace visualisations back to the operations that produced the data.
+
+One solution added preliminary exploration with Pandas; another documented the relational schema and measures used in a Power BI report. These went beyond the minimum brief. Their value lies in explaining what was added and why, rather than increasing the number of tools used.
 
 **Reference video on Data Masters:** [Python, APIs, Data Cleaning & Data Storytelling](https://www.youtube.com/watch?v=KfajLR944_8).
 

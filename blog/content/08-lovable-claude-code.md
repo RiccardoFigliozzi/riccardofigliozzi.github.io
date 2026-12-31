@@ -14,6 +14,14 @@ Lovable può essere comodo per ottenere rapidamente una prima versione, anche pe
 
 Nel confronto ho considerato anche un flusso misto: partire da un prototipo e proseguire sul codice con un coding agent. La rapidità iniziale non sostituisce la verifica delle funzionalità e delle configurazioni necessarie per rendere l’applicazione utilizzabile.
 
+## Cosa è stato costruito nella prova
+
+Il progetto confrontato nella live era una piattaforma per lo studio. Nella prova con Lovable, dopo una fase di domande e approvazione del piano, il sistema ha predisposto un database con Supabase e componenti per autenticazione e archiviazione. Il risultato iniziale ha comunque richiesto controlli e modifiche: una pagina generata o una configurazione proposta non garantiscono da sole che tutte le funzioni siano complete.
+
+Nella prova con Claude Code ho usato una skill di brainstorming per chiarire il contesto e poi verificato il comportamento dell’applicazione attraverso un’anteprima. Tra i passaggi mostrati c’erano la creazione di un utente di test e la correzione di problemi in funzionalità come quiz e videochiamata.
+
+Infine ho chiesto di documentare **stack e architettura** e di preparare indicazioni per il deployment. Il documento elencava configurazioni ancora necessarie, tra cui database, autenticazione e storage: un piano di pubblicazione è utile, ma non equivale a un’app già pronta per la produzione.
+
 [Guarda il video su Data Masters](https://www.youtube.com/watch?v=NlNx-PaZRoY)
 
 ## Continua a leggere

@@ -14,6 +14,14 @@ Quando un agente può leggere contenuti esterni e usare strumenti, occorre capir
 
 Un modo pratico per iniziare è limitare l’accesso a ciò che serve al compito, osservare le azioni proposte e valutare separatamente ogni integrazione. L’autonomia è utile quando è accompagnata dalla possibilità di capire e controllare ciò che il sistema sta facendo.
 
+## Gateway e memoria persistente
+
+Nella live ho descritto il ruolo del **gateway** come punto centrale che riceve richieste da canali di messaggistica e le instrada verso l’agente e i suoi strumenti. Per esempio, una richiesta può arrivare da Telegram e richiedere la lettura o la sintesi di email. La possibilità concreta dipende dalle integrazioni e dai permessi configurati.
+
+Un altro tema era la memoria persistente: conservare informazioni tra conversazioni può rendere l’assistente più utile, ma richiede di capire quali dati vengono salvati, dove si trovano e per quanto tempo servono. La comodità della continuità porta con sé nuove decisioni sulla gestione dei dati.
+
+Abbiamo discusso anche di skill apparentemente utili che possono contenere istruzioni o comandi indesiderati. Prima di aggiungerne una, è importante esaminarne la fonte e capire quali accessi richiede. Nel video ho citato uno scanner per skill come supporto all’analisi: non sostituisce la valutazione dei permessi e del contesto in cui si esegue il componente.
+
 [Guarda il video su Data Masters](https://www.youtube.com/watch?v=5s-JpjXR1-s)
 
 ## Continua a leggere

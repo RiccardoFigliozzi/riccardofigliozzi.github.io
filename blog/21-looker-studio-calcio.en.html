@@ -27,6 +27,10 @@
 <h2>Creating useful visualisations</h2>
 <p>The example imagined a team considering players and contract expiry dates. In that context a table, <strong>conditional formatting</strong> or a filter can highlight relevant information.</p>
 <p>Looker Studio organises these elements into a report, but selecting metrics remains the analyst’s responsibility. A clear visualisation makes data easier to discuss; it does not replace checking data quality.</p>
+<h2>Prepare the source before charting</h2>
+<p>In the football dataset, some market values were interpreted as text and needed checking as numbers. The season required care when converting it into a time dimension. If a data type does not match its meaning, sorting and measures may not behave as expected.</p>
+<p>I built a table with position, country, contract and market value. This preliminary view can suggest questions, such as which players to investigate or which contracts expire in a given period. A bar chart of values can then offer another perspective on the same source.</p>
+<p><strong>Conditional formatting</strong> can highlight rows or cells meeting a condition, such as an expiry date. Before using it for decisions, check nulls, date format and the rule’s definition: colour draws attention but does not certify data quality.</p>
 <p><a href="https://www.youtube.com/watch?v=5xUtsVtzA1Y" target="_blank" rel="noopener noreferrer">Watch the Data Masters video</a></p>
 <h2>Continue reading</h2>
 <ul>

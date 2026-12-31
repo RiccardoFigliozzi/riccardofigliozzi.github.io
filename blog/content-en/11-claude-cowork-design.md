@@ -1,4 +1,4 @@
-﻿# Claude Cowork and Design: from data to a dashboard and prototype
+# Claude Cowork and Design: from data to a dashboard and prototype
 
 In the live session I explored two activities: using **Claude Cowork** to work on data and documents, and using **Claude Design** to set up an interface. Both turn a request into a sequence of work that can be checked.
 
@@ -15,6 +15,14 @@ During a test I encountered **environment** setup problems. I showed how to chec
 ## Designing with Design
 
 Design addresses a visual problem: defining interface structure, components and appearance. Initial questions help clarify context before generating a proposal. Whether the output is a report or mockup, work does not end at the first generation: inspect it, explain what does not work and iterate.
+
+## Permissions, work plan and review
+
+I gave Cowork a folder containing CSV files. The interface warned that folder access could permit file operations, so choosing the folder and checking permissions are configuration steps before analysis. I suggested considering individual approvals when tighter control is desired.
+
+After an initial report I requested a dashboard with year and metric filters, then a Kanban view of activities. The result grew iteratively: verify the foundation, add a feature, and check that it is useful and works.
+
+Technical preparation affected the demonstration. When the environment was not ready, I checked disk space and retried configuration before proceeding. If an agent keeps repeating operations without a result, checking the environment may matter as much as rewriting the prompt.
 
 [Watch the Data Masters video](https://www.youtube.com/watch?v=qyRQ-9vISag)
 

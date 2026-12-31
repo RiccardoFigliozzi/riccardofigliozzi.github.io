@@ -1,4 +1,4 @@
-﻿# Claude Chat, Cowork, Code and Design: how workflows differ
+# Claude Chat, Cowork, Code and Design: how workflows differ
 
 The **Claude** ecosystem includes interfaces for different tasks: conversation, working with files, developing code and designing interfaces. In the video I compared them through practical examples.
 
@@ -15,6 +15,14 @@ With **Claude Code** I showed another example: starting from a report and creati
 Claude Design was presented as an environment for exploring interfaces and **mockups**, including through requests and clarification questions. The example was a language-learning platform.
 
 The useful distinction lies in the desired result: an answer, a set of documents, an application or a visual prototype each calls for different ways of working and different checks.
+
+## A skill for a project report
+
+In the demonstration I requested a skill for tracking business-project progress. Before producing the result, the tool asked about output format, context and whether to prepare test cases. I chose a Word document and examples for verification.
+
+The questions surface decisions a generic prompt might leave implicit. After receiving the report I could ask for additional sections and refine it. A skill does not eliminate review; it makes the process to repeat clearer.
+
+In the Cowork example, the initial folder held CSV files and the request called for cleaning, an HTML dashboard and a PDF report of steps and findings. Naming the **expected files** makes completeness easier to check.
 
 [Watch the Data Masters video](https://www.youtube.com/watch?v=rtrXKeGcCmM)
 
